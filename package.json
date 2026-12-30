@@ -9,13 +9,16 @@
     "build": "vite build --base=./",
     "preview": "vite preview",
     "ui": "node tests/browser.mjs",
-    "rules": "node scripts/forum.js"
+    "rules": "node scripts/forum.js",
+    "embeddings": "node scripts/embeddings.js",
+    "static-test": "node tests/static.mjs"
   },
   "keywords": [],
   "type": "module",
   "dependencies": {
     "@fontsource-variable/manrope": "^6.0.0",
     "@fontsource/ibm-plex-mono": "^6.0.1",
+    "@huggingface/transformers": "^4.4.0",
     "@vitejs/plugin-react": "^6.4.0",
     "cheerio": "^1.2.0",
     "lucide-react": "^1.96.0",

@@ -19,3 +19,7 @@ A Chromium-próba élő fórumkapcsolattal ellenőrizte a boltrablást, a teljes
 A 15 automatikus teszt és a böngészős ellenőrzés sikeres. A böngészőteszt szimulált AI-kieséskor is ellenőrzi a gyorskereső használhatóságát. A helyi Qwen3 4B processzoron futott. A szabad szöveges próbaválasz tévesen kezdő szintet feltételezett. A kiadott változatban a modell forrásrészleteket választhat, a saját maga által írt válasz nem jelenhet meg.
 
 Az élő Chromium-próba során a Discordon szerzett információ a 3.1-es pontot adta (20,2 mp), a három civil ATM-rablása a 15.9-es és 15.7-es pontot (14,8 mp), a kétfős közért kérdése pedig a 15.6-os pontot (12,2 mp). Ezek egyedi mérések, nem garantált válaszidők.
+
+## Vercelre szánt böngészős AI
+
+17 sikeres egységteszt. Statikus kiszolgálón, Chromiumban a géptől való távollét az 5.11., az előző napi halál megbosszulása a 3.3., a boltrablás a 15.6., a civil ATM-rablás a 15.9. és 15.7. pontot adta. Az idegen témájú kérdésre a súgó bizonytalan egyezést jelzett. A folyamat nem indított POST kérést. A modell betöltésének szimulált hibája mellett a gyorskeresés sikerült. Asztali és 360 képpont széles nézetben is futott próba. Az első válasz ezen a kapcsolaton kb. 4,8 másodperc, a következők 0,13–0,14 másodperc alatt érkeztek. A tényleges Vercel-telepítést nem vizsgáltuk.

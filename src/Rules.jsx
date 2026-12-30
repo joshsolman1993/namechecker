@@ -34,9 +34,10 @@ function Reference({ id, children }) {
   );
 }
 export default function Rules({ query, ask, copy }) {
-  const localHost = ["localhost", "127.0.0.1", "[::1]"].includes(
-    location.hostname,
-  );
+  const localHost =
+    ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname) &&
+    new URLSearchParams(location.search).get("ai") !== "browser";
+  const aiLabel = localHost ? "Helyi AI" : "Böngészős AI";
   const [ai, setAI] = useState(null),
     pending = useRef(null);
   function cancel() {
@@ -46,11 +47,26 @@ export default function Rules({ query, ask, copy }) {
   }
   useEffect(() => () => pending.current?.abort(), []);
   async function answer() {
-    if (!query.trim() || pending.current || !localHost) return;
+    if (!query.trim() || pending.current) return;
     const control = new AbortController();
     pending.current = control;
     setAI({ loading: true });
     try {
+      if (!localHost) {
+        const { browserAnswer } = await import("./browser-ai.js");
+        const result = await browserAnswer(
+          query,
+          rules,
+          data.date,
+          state !== "ok",
+          AbortSignal.any([control.signal, AbortSignal.timeout(240000)]),
+          (progress) => {
+            if (!control.signal.aborted) setAI({ loading: true, progress });
+          },
+        );
+        if (!control.signal.aborted) setAI(result);
+        return;
+      }
       const res = await fetch("./api/radar-ai", {
         method: "POST",
         headers: { "Content-Type": "application/json", "X-Radar": "local" },
@@ -73,8 +89,9 @@ export default function Rules({ query, ask, copy }) {
     } catch {
       if (!control.signal.aborted)
         setAI({
-          notice:
-            "A helyi AI nem érhető el. A RADAR.cmd indító és a qwen3:4b modell szükséges hozzá. A gyorskereső továbbra is használható.",
+          notice: !localHost
+            ? "A böngésző nem tudta betölteni az AI-modellt. Ellenőrizd a kapcsolatot és a szabad memóriát. A gyorskereső továbbra is használható."
+            : "A helyi AI nem érhető el. A RADAR.cmd indító és a qwen3:4b modell szükséges hozzá. A gyorskereső továbbra is használható.",
         });
     } finally {
       if (pending.current === control) pending.current = null;
@@ -83,9 +100,10 @@ export default function Rules({ query, ask, copy }) {
   const [data, setData] = useState(snapshot),
     [chapter, scope] = useState(""),
     [selected, select] = useState(""),
-    [state, setState] = useState("loading"),
+    [state, setState] = useState(localHost ? "loading" : "snapshot"),
     [refresh, reload] = useState(0);
   useEffect(() => {
+    if (!localHost) return;
     const controller = new AbortController();
     setState("loading");
     fetch("./api/classrules", {
@@ -106,12 +124,22 @@ export default function Rules({ query, ask, copy }) {
         if (!controller.signal.aborted) setState("local");
       });
     return () => controller.abort();
-  }, [refresh]);
+  }, [refresh, localHost]);
   const rules = useMemo(() => prepare(data), [data]);
-  const results = useMemo(
-    () => search(rules, query, chapter),
-    [rules, query, chapter],
-  );
+  const results = useMemo(() => {
+    const hits = search(rules, query, chapter);
+    if (!ai?.sources?.length) return hits;
+    const merged = new Map(hits.map((item) => [item.rule.id, item]));
+    for (const source of ai.sources) {
+      const rule = rules.find((item) => item.id === source.id);
+      if (rule && !merged.has(source.id)) merged.set(source.id, { rule });
+    }
+    const priority = (id) =>
+      ai.sources.findIndex((s) => s.id === id) + 1 || Infinity;
+    return [...merged.values()].sort(
+      (a, b) => priority(a.rule.id) - priority(b.rule.id),
+    );
+  }, [rules, query, chapter, ai?.sources]);
   const choose = (id) => {
     select(id);
     if (window.innerWidth <= 760)
@@ -160,18 +188,20 @@ export default function Rules({ query, ask, copy }) {
             ? "Frissítés…"
             : "Mentett változat"}{" "}
         · {data.date} · {rules.length} pont
-        <button
-          className="icon"
-          aria-label="Fórum ellenőrzése"
-          title="Fórum ellenőrzése"
-          disabled={state === "loading"}
-          onClick={() => {
-            cancel();
-            reload((n) => n + 1);
-          }}
-        >
-          <RefreshCw />
-        </button>
+        {localHost && (
+          <button
+            className="icon"
+            aria-label="Fórum ellenőrzése"
+            title="Fórum ellenőrzése"
+            disabled={state === "loading"}
+            onClick={() => {
+              cancel();
+              reload((n) => n + 1);
+            }}
+          >
+            <RefreshCw />
+          </button>
+        )}
       </div>
       <form
         className="search smartSearch"
@@ -217,29 +247,30 @@ export default function Rules({ query, ask, copy }) {
           <button type="submit" className="fast">
             Keresés
           </button>
-          {localHost && (
-            <button
-              type="button"
-              className="primary"
-              onClick={() =>
-                query.trim()
-                  ? answer()
-                  : document.querySelector("#rule-question").focus()
-              }
-              disabled={ai?.loading}
-              title="Helyi AI · Ctrl + Enter"
-            >
-              <BrainCircuit />
-              AI-válasz
-            </button>
-          )}
+          <button
+            type="button"
+            className="primary"
+            onClick={() =>
+              query.trim()
+                ? answer()
+                : document.querySelector("#rule-question").focus()
+            }
+            disabled={ai?.loading}
+            title={aiLabel + " · Ctrl + Enter"}
+          >
+            <BrainCircuit />
+            AI-válasz
+          </button>
         </div>
       </form>
-      {localHost && (
-        <div className="aiHint">
-          Helyi AI · Ctrl + Enter <span> A kérdésed ezen a gépen marad.</span>
-        </div>
-      )}
+      <div className="aiHint">
+        {aiLabel} · Ctrl + Enter{" "}
+        <span>
+          {localHost
+            ? "A kérdésed ezen a gépen marad."
+            : "Első használatkor kb. 165 MB letöltés. A kérdésed a böngészőben marad."}
+        </span>
+      </div>
       {ai && (
         <div className="assist" role="status">
           <div className="aiHead">
@@ -248,7 +279,11 @@ export default function Rules({ query, ask, copy }) {
             ) : (
               <BrainCircuit />
             )}
-            {ai.loading ? "Szabálypontok összevetése…" : "Helyi AI"}
+            {ai.loading
+              ? ai.progress != null && ai.progress < 100
+                ? "Modell betöltése · " + ai.progress + "%"
+                : "Szabálypontok összevetése…"
+              : aiLabel}
             <button
               className="icon"
               title={ai.loading ? "Megszakítás" : "Bezárás"}

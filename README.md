@@ -43,7 +43,7 @@ Az oldalsáv Szabályzat gombjával, Alt+S kombinációval vagy a [közvetlen he
 
 A [ClassRPG szabályzat](https://forum.classrpg.com/pages/fivem-rules/) 2026. december 19-i változata alapján 159 pont és 17 fejezet kereshető. A RADAR.cmd, az npm run dev és az npm run preview az /api/classrules útvonalon a szerverről ellenőrzi a fórumot a súgó megnyitásakor. A sikeres választ 30 percig gyorsítótárazza. Az online névellenőrzés kapcsolója csak a Wikimedia-keresést szabályozza. Aktív fórumkapcsolatnál a Teljes szabálypont alatt a felsorolás szövege is olvasható. A megváltozott pont korábbi összefoglalóját a rendszer elrejti. A forrásoldal szerkezeti változása esetén ellenőrizd a scripts/forum.js feldolgozóját.
 
-A RADAR-web.zip statikus tárhelyen a mentett szómutatót, a kivonatokat és a fórumlinkeket használja. Az élő lekérdezéshez azonos útvonalon működő kiszolgáló szükséges. A Vite fejlesztői és előnézeti szerverét ne tedd nyilvánossá. Statikus frissítéshez futtasd az npm run rules parancsot, hasonlítsd össze a src/forum-index.json módosult pontjait a fórummal, ellenőrizd a src/answers.json szövegeit, majd csak az átnézett kivonatok version mezőjét igazítsd az indexhez. Új vagy törölt pontoknál frissítsd a teszteseteket is. Futtasd az npm test és az npm run build parancsot, majd cseréld a tárhelyen a dist tartalmát.
+A RADAR-web.zip statikus tárhelyen a mentett szómutatót, a kivonatokat és a fórumlinkeket használja. Az élő lekérdezéshez azonos útvonalon működő kiszolgáló szükséges. A Vite fejlesztői és előnézeti szerverét ne tedd nyilvánossá. Statikus frissítéshez futtasd az npm run rules parancsot, hasonlítsd össze a src/forum-index.json módosult pontjait a fórummal, ellenőrizd a src/answers.json szövegeit, majd csak az átnézett kivonatok version mezőjét igazítsd az indexhez. Új vagy törölt pontoknál frissítsd a teszteseteket is. Futtasd az npm run embeddings, npm test és npm run build parancsot, majd cseréld a tárhelyen a dist tartalmát.
 
 ## Helyi AI-válasz
 
@@ -53,4 +53,14 @@ A helyi kiszolgáló az Ollama [Qwen3 4B](https://ollama.com/library/qwen3:4b) m
 
 A program a 127.0.0.1:11434 helyi végpontot hívja. A fórum lekéréséhez nincs szükség a kérdés elküldésére. A modell új keresőkifejezéseket javasolhat és forrásrészleteket rangsorol. A megjelenített szöveget a RADAR a kiválasztott fórumrészletekből és az adott verzióhoz ellenőrzött kivonatokból állítja össze. A szűrés korlátozza az önkényes válaszokat, de a modell kiválaszthat nem odaillő pontot és kihagyhat kivételt. Ellenőrizd a linkeket.
 
-Az AI csak a saját gépen futtatott RADAR-ban érhető el. A statikus webcsomagban továbbra is a gyorskereső működik. Ne tedd nyilvánosan elérhetővé az Ollama vagy a Vite portját.
+Az Ollama csak a saját gépen futtatott RADAR-ban érhető el. A statikus változat külön böngészős modellt használ. Ne tedd nyilvánosan elérhetővé az Ollama vagy a Vite portját.
+
+## Böngészős AI Vercelen
+
+A Git-alapú Vercel-projektnél a forrás gyökeréből a Vite buildet használd. A build parancsa `npm run build`, a kimenet `dist`. Sem AI-kulcs, sem Ollama nem kell. A build a kész src/semantic-index.json fájlt használja. A verziózott forrás része legyen ez a fájl is. A statikus csomag a mentett fórumváltozat kivonatait használja, a dátum a súgó tetején látszik.
+
+A webes Szabályzat felületen az AI-válasz vagy Ctrl+Enter kérésre a böngésző letölti a [többnyelvű MiniLM](https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2) rögzített változatát a Hugging Face-ről. A futtató és a nyelvi adatok a modellel együtt első használatkor körülbelül 165 MB-ot igényelnek. A böngésző gyorsítótárazhatja a fájlokat. A számítás a felhasználó gépén történik. A szabályzati kérdés nem kerül modell-API-hoz. A letöltési szolgáltatás hálózati kapcsolatot igényel, és a tárhely adatforgalmi kerete továbbra is számít. Ha a modell nem elérhető, a gyorskereső használható marad.
+
+A [Transformers.js](https://huggingface.co/docs/transformers.js/en/index) a kérdés jelentését a pontok előre kiszámított vektoraival hasonlítja össze. A RADAR a hagyományos egyezéseket is figyelembe veszi, és kivonatot ad forráshivatkozással. Ez nem beszélgetőmodell. A hasonló szövegek összekeverhetők. A döntést a fórum alapján ellenőrizd.
+
+A szabályzat frissítése után az ellenőrzött kivonatokból az `npm run embeddings` parancs készít új indexet. Ehhez egyszer le kell tölteni a modellt a fejlesztői gépre. Az indexet is frissítsd a tárolóban. A böngészős mód helyben a `/?ai=browser#szabalyzat` útvonalon próbálható. A statikus próbához a dist mappát a 127.0.0.1:4182 címen kiszolgálva futtasd az `npm run static-test` parancsot.
