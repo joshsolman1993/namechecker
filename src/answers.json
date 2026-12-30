@@ -1,0 +1,638 @@
+{
+  "1.1": {
+    "version": "458c6270e84236c8",
+    "text": "A szabályok minden játékosra vonatkoznak."
+  },
+  "1.2": {
+    "version": "529edc9b6159698d",
+    "text": "Magyarul kell játszani."
+  },
+  "1.3": {
+    "version": "a3e79900c10308c7",
+    "text": "A vezetőség módosíthatja a szabályokat. A dátum a fórumoldal tetején látszik."
+  },
+  "1.4": {
+    "version": "21187c88fab3efa8",
+    "text": "Külön előírás hiányában az admin mérlegeli, mi életszerű."
+  },
+  "2.1": {
+    "version": "9d54eeb114dbbd7a",
+    "text": "IC a karakter nézőpontja, OOC a játékon kívüli helyzet."
+  },
+  "2.2": {
+    "version": "d721fa96cf377c6b",
+    "text": "Az LVL a karakterszint, a PP a prémium pont."
+  },
+  "2.3": {
+    "version": "d3a723a5d755658b",
+    "text": "A kick megszakítja a játékos kapcsolatát a szerverrel."
+  },
+  "3.1": {
+    "version": "547ab4a31830825f",
+    "text": "MG esetén a karakter olyan információt használ, amelyet a játékos a szerepjátékon kívül szerzett."
+  },
+  "3.2": {
+    "version": "edc6e449b149b8e0",
+    "text": "DM az indokolatlan ölés. Rendőrnek és illegális frakciótagnak is kell RP-előzmény a lövöldözéshez."
+  },
+  "3.3": {
+    "version": "c10f7985a6091e73",
+    "text": "Az adott halálért később sem állhatsz bosszút. Az RP lezárása után például az autódért visszamehetsz."
+  },
+  "3.4": {
+    "version": "59b55521bd5bd591",
+    "text": "A karakternek életszerűen reagálnia kell a veszélyre. Fegyveres fenyegetésnél nem hősködhet."
+  },
+  "3.5": {
+    "version": "18ef1cbd73457f50",
+    "text": "DB esetén a játékos járművel öl."
+  },
+  "3.6": {
+    "version": "730f8569ab88bc05",
+    "text": "Megjelenéskor 3–4 másodperces védelem jár."
+  },
+  "3.7": {
+    "version": "930a30306c55cb37",
+    "text": "Más karakterének reakcióját nem döntheted el helyette."
+  },
+  "3.8": {
+    "version": "42f699e64a61142e",
+    "text": "Az életszerűtlen viselkedés, például az irreális menekülés NonRP lehet."
+  },
+  "3.9": {
+    "version": "928e95176210532b",
+    "text": "Jelentős, másoknak nem látható cselekvéshez használd a /me parancsot."
+  },
+  "3.10": {
+    "version": "9f63dac05c5d3400",
+    "text": "A karaktered személyiségével és szerepével összeegyeztethető módon kell viselkedned."
+  },
+  "3.11": {
+    "version": "e8e66260f73ad697",
+    "text": "Egy beszólás önmagában nem életszerű indok az ölésre."
+  },
+  "3.12": {
+    "version": "4e6fd93fb21a1cca",
+    "text": "Nyilvános, forgalmas helyen tilos rabolni."
+  },
+  "3.13": {
+    "version": "2522f59a0ba40eae",
+    "text": "Az aktív szerepjáték a helyzet lezárásáig tart."
+  },
+  "3.14": {
+    "version": "6e64157e48ea97e1",
+    "text": "Üldözés vagy hasonló RP után várj 20 percet. Csak akkor lépj ki, ha a helyzet lezárult és nem folytatódott."
+  },
+  "3.15": {
+    "version": "3d9dc59dd922e498",
+    "text": "Halál vagy anim után nem kapcsolódhatsz vissza ugyanabba a helyzetbe."
+  },
+  "3.16": {
+    "version": "4d5e5080bd42635d",
+    "text": "Meneküléshez is kell indok, a szerepkörtől függetlenül."
+  },
+  "3.17": {
+    "version": "da02e5b287668fed",
+    "text": "Szándékos öngyilkosságért súlyos büntetés jár."
+  },
+  "3.18": {
+    "version": "746a8b43138236c9",
+    "text": "Aktív RP-ben nem használhatsz prémiumkártyát."
+  },
+  "3.19": {
+    "version": "5188cdd746d1c965",
+    "text": "Aktív RP alatt a gyógyszerhasználat korlátozott."
+  },
+  "3.20": {
+    "version": "c88767640575fc2c",
+    "text": "NPC-t nem bánthatsz. A bolti és banki rablás kivétel."
+  },
+  "3.21": {
+    "version": "ecfa4caeba365855",
+    "text": "A /do paranccsal nem ugorhatsz előre az időben."
+  },
+  "3.22": {
+    "version": "c2a679f37b901d44",
+    "text": "Szexuális RP nem engedélyezett. Erőszakos RP-hez a másik fél beleegyezése kell."
+  },
+  "3.23": {
+    "version": "49492fde9198d0f2",
+    "text": "A sérülés súlyának megfelelően folytasd a szerepjátékot."
+  },
+  "3.24": {
+    "version": "45e7fc515316a645",
+    "text": "Animban lévőt alapból nem rabolhatsz ki. A közös RP és a sziget kivételt jelenthet."
+  },
+  "3.25": {
+    "version": "ed4c86df1662a4d2",
+    "text": "Különítsd el az IC és OOC kommunikációt."
+  },
+  "3.26": {
+    "version": "7e2a9549dd07ee8d",
+    "text": "A graffiti illeszkedjen a karakterhez, és nem lehet sértő."
+  },
+  "3.27": {
+    "version": "fb257e477c29db8c",
+    "text": "Fegyverviseléshez indok, az engedélyköteles típusokhoz engedély kell."
+  },
+  "3.28": {
+    "version": "f6833a184c0b93fe",
+    "text": "A szolgálatos mentőst sem elrabolni, sem kirabolni nem szabad."
+  },
+  "4.1": {
+    "version": "ece215fb16bb5000",
+    "text": "Játékosonként egy fiók és egy karakter lehet."
+  },
+  "4.2": {
+    "version": "41d23a0ecf3c25a8",
+    "text": "A karakter vagy fiók megosztása és átadása végleges tiltást eredményez."
+  },
+  "4.3": {
+    "version": "db3234f8bf48ff1b",
+    "text": "Büntetés alatt sem indíthatsz másik fiókot."
+  },
+  "4.4": {
+    "version": "80ae9e3350c3be43",
+    "text": "Ha megváltozott a serial, belépés előtt kérj cserét."
+  },
+  "4.5": {
+    "version": "fa868238db72e63c",
+    "text": "Hírességnév vagy poénnév végleges kitiltást von maga után. Alapesetben egy külföldi hangzású vezeték- és egy keresztnév kell. Magyar hangzású névrész sem használható."
+  },
+  "4.6": {
+    "version": "ecb1a05c9cd9dafa",
+    "text": "A külső és az öltözet legyen életszerű."
+  },
+  "4.7": {
+    "version": "26c6f46610b45933",
+    "text": "Az UCP-n kérhetsz névváltást, a körözést ez nem szünteti meg."
+  },
+  "5.1": {
+    "version": "414109521f37f4c8",
+    "text": "OOC sértésért jail vagy kitiltás járhat."
+  },
+  "5.2": {
+    "version": "b01006e33db79c26",
+    "text": "Az admin megtévesztése tilos."
+  },
+  "5.3": {
+    "version": "b1f0bf17030bd260",
+    "text": "Játékbeli vagyon OOC értékesítését kezdeményezni is tilos."
+  },
+  "5.4": {
+    "version": "cf6f59e0c1be5f3a",
+    "text": "Másik szervert nem reklámozhatsz."
+  },
+  "5.5": {
+    "version": "59c6e97049abe6b6",
+    "text": "A játékot automatizáló eszközök és az AFK-védelem kijátszása tiltott."
+  },
+  "5.6": {
+    "version": "f387d037f23a658c",
+    "text": "Jelentsd a hibát az adminoknak, ne használd ki."
+  },
+  "5.7": {
+    "version": "4bc556bb65dd5472",
+    "text": "Ne áraszd el ismétlődő interakciókkal a szervert."
+  },
+  "5.8": {
+    "version": "b510c257fc0441d5",
+    "text": "Külső beszélgetésből származó információt nem használhatsz a karaktereddel."
+  },
+  "5.9": {
+    "version": "f1d7209a4917cd9c",
+    "text": "Közvetíthetsz, de más streamjéből IC előnyt szerezni MG."
+  },
+  "5.10": {
+    "version": "4421b4f0326bfe0f",
+    "text": "A panaszkönyv használatát nem kell előre bejelenteni."
+  },
+  "5.11": {
+    "version": "0c838dea42c34b66",
+    "text": "30 perc AFK után az admin kirúghat. Az AFK nem növeli a játékidőt."
+  },
+  "5.12": {
+    "version": "e478531afb9fab17",
+    "text": "OOC értesülést IC csatornán sem adhatsz tovább."
+  },
+  "5.13": {
+    "version": "282657f4518d8b73",
+    "text": "Játékon kívüli sérelem miatt nem üldözhetsz másik játékost."
+  },
+  "5.14": {
+    "version": "76c3b50500d4b51d",
+    "text": "A voice a karakter beszédére szolgál."
+  },
+  "5.15": {
+    "version": "96431309f5815969",
+    "text": "Hamis log vagy bizonyíték végleges tiltást von maga után."
+  },
+  "6.1": {
+    "version": "de552d6878beeaf1",
+    "text": "A szintet az aktív játékidő határozza meg, a felső határ 100."
+  },
+  "6.2": {
+    "version": "71c93d369a41f083",
+    "text": "A 6. szint alatt álló játékos nem rabolható ki, kivéve a szigeten. Kezdő nem lehet rabló."
+  },
+  "6.3": {
+    "version": "d5825a5fa4c37ac1",
+    "text": "A szintrendszer megkerüléséért végleges tiltás jár."
+  },
+  "6.4": {
+    "version": "c9287580f7dc6301",
+    "text": "A szigeten nincs szintvédelem."
+  },
+  "7.1": {
+    "version": "f616a732486dc50b",
+    "text": "A halál tárgyvesztéssel járhat, prémium és event fegyvernél figyelmeztetéssel."
+  },
+  "7.2": {
+    "version": "6180e9ce2b286e69",
+    "text": "10 perc áll rendelkezésedre az ördög megtalálására. A játék megnyerésével visszakapod a tárgyaidat."
+  },
+  "7.3": {
+    "version": "0323257fc156713c",
+    "text": "A halál közvetlen előzményeit és a kapcsolódó információkat a karakter elfelejti."
+  },
+  "7.4": {
+    "version": "069ab40ac1ab5ecd",
+    "text": "A mentős animból segíthet fel, halálból nem."
+  },
+  "7.5": {
+    "version": "1ae5f28a51c78347",
+    "text": "Bug vagy szabálysértés okozta veszteségnél FA vagy SA segíthet."
+  },
+  "7.6": {
+    "version": "7d88d85870aa2e91",
+    "text": "A CK lezárja a karakter történetét. Hosszabb, kidolgozott RP kell hozzá."
+  },
+  "8.1": {
+    "version": "094b0f56ce1c961e",
+    "text": "A védett körbe tartoznak többek között a prémium, event és frakciótárgyak, valamint a skines fegyverek."
+  },
+  "8.2": {
+    "version": "b0bc5187b40f23ad",
+    "text": "Védett tárgyat rablással sem szerezhetsz meg, csomagtartóból sem."
+  },
+  "9.1": {
+    "version": "4d6dca124a5334a4",
+    "text": "Az általános felső határ 500 000 Ft. Jármű, tuning, ingatlan, prémium- és eventtárgy, illetve nyereményjáték esetén átverni tilos."
+  },
+  "9.2": {
+    "version": "8f5b9cb532de5276",
+    "text": "Normál fegyver állapotát a vevő ellenőrizze még vétel előtt."
+  },
+  "9.3": {
+    "version": "ff7073f2a99f59cc",
+    "text": "Rendszeres átverésért végleges tiltás jár."
+  },
+  "9.4": {
+    "version": "5bc81b7c2fc9dbc0",
+    "text": "Bizonyos saját kockázatú ügyletekre, például részletfizetésre nem érvényes az általános összeghatár."
+  },
+  "9.5": {
+    "version": "464b389cb3aaa907",
+    "text": "Ha a rendszer nem rögzíti az üzletet, a megállapodást /me használatával kell dokumentálni."
+  },
+  "9.6": {
+    "version": "a7ed8a54f992e609",
+    "text": "A rögzített szerződésen kívül eső ígéretek kockázatát a játékos viseli."
+  },
+  "9.7": {
+    "version": "c4cb07f0c0676dbd",
+    "text": "Játékos pénzügyi szolgáltatását saját kockázatra használhatod."
+  },
+  "9.8": {
+    "version": "97df46e7018b1bb1",
+    "text": "A kamat 1%, legfeljebb 100 millió Ft kamatalapra."
+  },
+  "9.9": {
+    "version": "841f2c79abbe99ec",
+    "text": "Vagyon átjátszása tilos. Az egyszeri segítség más megítélés alá eshet."
+  },
+  "9.10": {
+    "version": "eee67ce5db851311",
+    "text": "Egy /pay átadás maximuma 1 milliárd Ft."
+  },
+  "9.11": {
+    "version": "61940b66d0eb7de2",
+    "text": "Frakcióvagyont nem adhatsz el."
+  },
+  "9.12": {
+    "version": "9730ee050bec6ed4",
+    "text": "A hibából származó vagyont be kell jelenteni."
+  },
+  "9.13": {
+    "version": "0211c90031799657",
+    "text": "A vezetőség vizsgálja a gyanús vagyonosodást."
+  },
+  "9.14": {
+    "version": "35900bad3b93ea82",
+    "text": "Hirdetés alapján nem rabolhatsz és nem ejthetsz foglyot."
+  },
+  "9.15": {
+    "version": "5938bfdf9426b323",
+    "text": "A letett tárgyat más is felveheti. A rendszer 24 óránként takarít."
+  },
+  "10.1": {
+    "version": "0f95898ef8c6049e",
+    "text": "Az alapmunkák között megtalálod a ClassTranst, a pénztárost és a taxit."
+  },
+  "10.2": {
+    "version": "c4c7a29ea4a4f5d2",
+    "text": "Az alap- vagy céges munkát végző játékost védelem illeti meg. Rendőri intézkedés ettől még lehetséges."
+  },
+  "10.3": {
+    "version": "8a490b4610188440",
+    "text": "Magáncélra nem használhatod a munkajárművet, rövid megálló belefér."
+  },
+  "10.4": {
+    "version": "41c4df270f8f15e6",
+    "text": "Horgászt csak félreeső helyen rabolhatsz ki. Aktív horgászatkor a fogását nem viheted el."
+  },
+  "10.5": {
+    "version": "e92bd39ba4a3fc02",
+    "text": "A céges munkásokat is védi a rablási tilalom."
+  },
+  "10.6": {
+    "version": "d5436e4da5c468b0",
+    "text": "Munka közben is az általános AFK-határ érvényes."
+  },
+  "10.7": {
+    "version": "ef7459c8fb5743c9",
+    "text": "A taxidíjat minden esetben rendezned kell."
+  },
+  "10.8": {
+    "version": "4cf9bf127f8f7679",
+    "text": "A kosár és a benne lévő gombák nem rabolhatók."
+  },
+  "11.1": {
+    "version": "5513f10fd7549252",
+    "text": "A részvételhez nincs szint- vagy tagsági feltétel."
+  },
+  "11.2": {
+    "version": "f5bf530c4157bd0c",
+    "text": "A licit területén tilos a rablás és lövöldözés."
+  },
+  "11.3": {
+    "version": "846331aaa219b1b7",
+    "text": "A nyert raktár 3 óráig marad meg."
+  },
+  "12.1": {
+    "version": "6c6f7aa55bbb3bc5",
+    "text": "A városházán havonta jelentsd be az ingatlant."
+  },
+  "12.2": {
+    "version": "8574a5f7cd4f1276",
+    "text": "A bérlet egyhetes, a lejárat előtti 48 órában hosszabbítható."
+  },
+  "12.3": {
+    "version": "12d8f50a791605e4",
+    "text": "Ingatlanügyletben nincs megengedett átverési érték."
+  },
+  "12.4": {
+    "version": "83b99c712af9f4f7",
+    "text": "Járművel nem lehet átverni a vevőt."
+  },
+  "12.5": {
+    "version": "cd8191bd5343f6b4",
+    "text": "Próbaúton nem szabad rabolni."
+  },
+  "12.6": {
+    "version": "0e5fa234e37e602a",
+    "text": "Sértő, politikai vagy viccnek szánt rendszám nem használható."
+  },
+  "12.7": {
+    "version": "d8d1cef670c185f4",
+    "text": "A csomagtartóban lévő védett tárgyakat ott kell hagyni."
+  },
+  "12.8": {
+    "version": "a11dae4929ba8b21",
+    "text": "Járó motorú jármű elviteléhez komoly RP-indok kell. A munkás-, mentő- és szerelőjármű védett."
+  },
+  "12.9": {
+    "version": "497612198de4dc71",
+    "text": "A leszállás legyen életszerű és indokolható."
+  },
+  "12.10": {
+    "version": "f5425cbc617b1e5c",
+    "text": "A sátrakat üres helyen, ütközés nélkül kell elhelyezni."
+  },
+  "12.11": {
+    "version": "df79f626d3562bf6",
+    "text": "Árvitánál bizonyítani kell a megállapodást."
+  },
+  "13.1": {
+    "version": "f32581aab95d44d4",
+    "text": "A mentők, szerelők és rendőrök legálisak, a bandák és kartellek illegálisak."
+  },
+  "13.2": {
+    "version": "5c752a9e94c25abc",
+    "text": "Illegális frakcióba fórumon nem toborozhatsz. Rang nem árusítható."
+  },
+  "13.3": {
+    "version": "0c7d1fe0bb87f508",
+    "text": "Frakciótárgyakkal nem kereskedhetsz, a HQ sem adható bérbe."
+  },
+  "13.4": {
+    "version": "ae85f6b8fc77cf5b",
+    "text": "A frakció pénzét nem költheted magadra."
+  },
+  "13.5": {
+    "version": "bb5c14b55c6ca222",
+    "text": "A frakció jogköreit rendeltetésszerűen használd."
+  },
+  "13.6": {
+    "version": "752fb0aa24d790d6",
+    "text": "A vezető a tagjaiért is felelősséggel tartozik."
+  },
+  "13.7": {
+    "version": "b84278e5a5a7d22e",
+    "text": "Két figyelmeztetés a frakció deaktiválásához vezet."
+  },
+  "13.8": {
+    "version": "8905b5cc7fe96eab",
+    "text": "A kiírt árnál többet a szerelő nem kérhet. Borravaló adható."
+  },
+  "13.9": {
+    "version": "268c48cc0d0a6b66",
+    "text": "30 napon belüli távozásnál a leader 150 perces FK jump jailt kérhet. Enélkül egy hétig nem léphetsz másik frakcióba."
+  },
+  "13.10": {
+    "version": "e1d6ada53faebd2b",
+    "text": "A háborúhoz komoly karakteren belüli előzmény szükséges."
+  },
+  "14.1": {
+    "version": "abfc19de643cbf81",
+    "text": "A rendőrség látja el a rendvédelmet."
+  },
+  "14.2": {
+    "version": "6f196f11c1eb6fa4",
+    "text": "A rablás önmagában nem elég ok a rendőri tűznyitáshoz."
+  },
+  "14.3": {
+    "version": "4e2b75ce4aea98ab",
+    "text": "Járműből nem használhatsz sokkolót."
+  },
+  "14.4": {
+    "version": "7c9a4c365d5aa1f5",
+    "text": "Az elkobzott tárgyakat ki kell dobni."
+  },
+  "14.5": {
+    "version": "2379532a3380bb17",
+    "text": "Illegális HQ-n rendőr csak megalapozott indokkal intézkedhet."
+  },
+  "14.6": {
+    "version": "3ab282073430f213",
+    "text": "A rendőrség szándékos provokálása tiltott."
+  },
+  "14.7": {
+    "version": "4f46a79db3d1e7a6",
+    "text": "Szolgálatos rendőr elrablásához legalább 5 elkövető, illegális frakció, nyomós ok és elegendő szolgálatos rendőr kell."
+  },
+  "14.8": {
+    "version": "cb67a0351a796977",
+    "text": "Szolgálati autó ellopásához nyomós ok kell."
+  },
+  "14.9": {
+    "version": "18e4830c50a3929b",
+    "text": "MDC-hozzáféréssel nem kedvezhetsz ismerősnek."
+  },
+  "14.10": {
+    "version": "ab73aefbb09df045",
+    "text": "Telepített mérő mellett újabb sebességmérés nem végezhető."
+  },
+  "14.11": {
+    "version": "ac92af132a734088",
+    "text": "A széfbe rendőr sem nézhet be házkutatáskor. A jármű átvizsgálható."
+  },
+  "14.12": {
+    "version": "953ef3e37ddbf735",
+    "text": "A bírság összegét a BTK határozza meg."
+  },
+  "14.13": {
+    "version": "937bef80220fd927",
+    "text": "A tárgyaló külön védelmet élvez, a támadás feltételeit ellenőrizd a forrásban."
+  },
+  "14.14": {
+    "version": "bb2bc0f0895f73c8",
+    "text": "A szolgálati csekk elől nem futhatsz el."
+  },
+  "14.15": {
+    "version": "f0d16900257a9c31",
+    "text": "Skines és prémium tárgyaknál a harmadik figyelmeztetés számít."
+  },
+  "14.16": {
+    "version": "952a7d646709b850",
+    "text": "Egyedül ne kezdeményezz indokolatlan tűzharcot jelentős túlerővel."
+  },
+  "14.17": {
+    "version": "3319cf17d48d374a",
+    "text": "Az NNI nyomozó szerepben bankrablásnál és túszhelyzetnél is jelen lehet."
+  },
+  "14.18": {
+    "version": "0c5fbeabea887210",
+    "text": "Nyomozáshoz legfeljebb 3 napra foglalható le a telefon."
+  },
+  "15.1": {
+    "version": "dd7b8871ff416d14",
+    "text": "Rabláskor elő-RP és egyértelmű felszólítás szükséges."
+  },
+  "15.2": {
+    "version": "b85aaaee8730928c",
+    "text": "A rablás pénzlimitje 1 000 000 Ft."
+  },
+  "15.3": {
+    "version": "47ae7aaf66615fe4",
+    "text": "Iratot, telefont, kulcsot és védett tárgyat nem vihetsz el. Széf vagy jármű kinyitására sem kényszeríthetsz."
+  },
+  "15.4": {
+    "version": "e16bd4454c531ea2",
+    "text": "Rablás után az áldozat nem bántható. A zsákmányt nem szállíthatod helikopterrel."
+  },
+  "15.5": {
+    "version": "6c0d2ef0b8e34deb",
+    "text": "Forgalmas helyen, tesztvezetésnél és hirdetésből tilos rabolni. A további helyzetekhez nézd meg a kivételeket."
+  },
+  "15.6": {
+    "version": "7e46f5a460c2a217",
+    "text": "Boltrabláshoz legalább 2 fő kell. Az elő-RP kötelező. Megfelelő tudással civil is rabolhat boltot."
+  },
+  "15.7": {
+    "version": "0a1a3b6dc987697e",
+    "text": "ATM-rabláshoz legalább 3 fő kell. A kazettát helikopterrel nem szállíthatod."
+  },
+  "15.8": {
+    "version": "6726e8ce53700587",
+    "text": "Bankrabláshoz legalább 5 fő szükséges."
+  },
+  "15.9": {
+    "version": "7195967b0ad9fd9a",
+    "text": "ATM-et és bankot kizárólag illegális frakció rabolhat. Civil nem vehet részt."
+  },
+  "15.10": {
+    "version": "b81883be5d24cf12",
+    "text": "Túszejtéshez minimum 5 fő, illegális frakció és nyomós indok kell. Túszonként legfeljebb 3 000 000 Ft kérhető."
+  },
+  "15.11": {
+    "version": "69bfec60c1433bb6",
+    "text": "A leadópontoknál nem szabad lesben várni."
+  },
+  "15.12": {
+    "version": "ed902ced71d48053",
+    "text": "A szigeten kezdő és animban lévő játékos is kirabolható."
+  },
+  "15.13": {
+    "version": "5f912f696b88d9e5",
+    "text": "Mesterlövészfegyver csak túszhelyzetben, RAID-nél vagy bankrablásnál jöhet szóba."
+  },
+  "15.14": {
+    "version": "a98b2b97862ed2b6",
+    "text": "Gránáthoz IC-indok kell. Oda, ahol túsz van, nem dobhatsz gránátot."
+  },
+  "16.1": {
+    "version": "19bfeec623b532fb",
+    "text": "Reportban kérhetsz segítséget, IC előnyt nem kérhetsz."
+  },
+  "16.2": {
+    "version": "06e6ba57f8408f30",
+    "text": "Az admin sértegetésének végleges tiltás lehet a következménye."
+  },
+  "16.3": {
+    "version": "729721205ba933a0",
+    "text": "Az eljáró admin vagy FA/SA engedhet ki AdminJailből."
+  },
+  "16.4": {
+    "version": "ed25baa2cc603812",
+    "text": "Bizonyítékkal a fórumon tehetsz adminpanaszt. A vizsgálat 48 órán belül indul."
+  },
+  "16.5": {
+    "version": "8db129cf477317a4",
+    "text": "A játékos elleni panaszt a fórumon, bizonyítékkal add be. Az elbírálást 48 órán belül kezdik meg."
+  },
+  "16.6": {
+    "version": "1945ed256e94284f",
+    "text": "Feloldást a fórumon kérhetsz. Indokkal más nevében is kérelmezheted."
+  },
+  "16.7": {
+    "version": "9cb4a8400bf69c7c",
+    "text": "Alapesetben az admin nem kérhet hozzáférést a számítógépedhez."
+  },
+  "16.8": {
+    "version": "cc08220daa2dd610",
+    "text": "A szankciót az admin és a vezetőségi előírások határozzák meg."
+  },
+  "16.9": {
+    "version": "59cac6e1626a1a7a",
+    "text": "Többek között a fiók eladása vagy megosztása végleges kitiltást jelent."
+  },
+  "16.10": {
+    "version": "ee4cec81e6b1e718",
+    "text": "Általában videó kell. Bizonyos helyzetekben képernyőkép is elég."
+  },
+  "17.1": {
+    "version": "4d189b80378a5c8b",
+    "text": "A /me a karakter cselekvését, a /do a körülményeket jelzi. A /b OOC üzenet, a /pay pénzátadás."
+  }
+}

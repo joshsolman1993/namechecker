@@ -1,0 +1,1137 @@
+{
+  "date": "2026. 12. 19.",
+  "chapters": {
+    "1": "A szabályzatról",
+    "2": "Fogalmak",
+    "3": "Általános szerepjátékos szabályok",
+    "4": "Account és karakter",
+    "5": "OOC szabályok",
+    "6": "Szintrendszer és kezdők védelme",
+    "7": "Halál és sérülés",
+    "8": "Védett tárgyak",
+    "9": "Gazdaság és kereskedelem",
+    "10": "Munkák, hobbik, vállalkozások",
+    "11": "Raktárlicit",
+    "12": "Ingatlan, jármű, rendszám",
+    "13": "Frakciók",
+    "14": "Rendvédelem",
+    "15": "Bűncselekmények",
+    "16": "Adminok, büntetések, panasz",
+    "17": "Parancsok"
+  },
+  "rules": [
+    {
+      "id": "1.1",
+      "title": "Hatály",
+      "chapter": "1",
+      "version": "458c6270e84236c8",
+      "terms": "a adminokat ami az azt discordon el fel fórumon függetlenül ha hangzik használata használhatod ic játékban játékosra kapsz külső lásd minden mintha nem programok rangtól rágalmazod szabályzat szankciót szerveren szervert szidod szinttől tetted ugyanúgy vagy volna érvényes és"
+    },
+    {
+      "id": "1.2",
+      "title": "Nyelv",
+      "chapter": "1",
+      "version": "529edc9b6159698d",
+      "terms": "a hivatalos magyar nyelve szerver"
+    },
+    {
+      "id": "1.3",
+      "title": "A szabályzat módosítása",
+      "chapter": "1",
+      "version": "a3e79900c10308c7",
+      "terms": "a az bármelyik bővíteni dátuma felülírni jogosult módosítani módosítás olvasható pontján szabályzat szabályzatot tetején utolsó vagy vezetőség"
+    },
+    {
+      "id": "1.4",
+      "title": "Nem szabályozott helyzetek",
+      "chapter": "1",
+      "version": "21187c88fab3efa8",
+      "terms": "a admin alapján az bekerül dönt egy előfordul gyakran ha helyzetre idővel józan külön nincs realitás szabály szabályzatba valami és ész"
+    },
+    {
+      "id": "2.1",
+      "title": "Alapfogalmak",
+      "chapter": "2",
+      "version": "9d54eeb114dbbd7a",
+      "terms": "a afk amelyből ami anim away azért bejárata belül belüli campelés character check ck cp cselekvések dolgok egy eljátszása előnyt felsegítheti folytatja from földre függően game helyre hogy hosszabb ic ig in indokolatlan interior irl is ismételt játékban játékon játékos játékosokkal karakter karakterrel került keyboard kill később kívüli közelében life megjelenés megtörténő megölése mentős másik nem of ooc out pedig point például real roleplay rp spawn szemben szemszöge szerepjáték szerezz számítógéped sérült sérüléstől tudása után vagy való visszatérés várakozás végleges állapota életben érkező és új újraéledés"
+    },
+    {
+      "id": "2.2",
+      "title": "Rendszerek és itemek",
+      "chapter": "2",
+      "version": "d721fa96cf377c6b",
+      "terms": "a ablakában adatbázisa alap amelyet arany automatikusan az belüli besorolású bizonyos ből casino cc coin duty el ellátott eltöltött event eventeken eventen ezen fegyver fk frakció frakciós idő információs is item itemek jár játékban játékbeli játékon játékért kapott karaktered kaszinó kivételek kívül körvonala kötött lvl mdc megszerezhető mellé nonscriptes ns nélküli passban pont pp prémium pénzért rangnál rendvédelem script scriptek scripthez skines skinnel során szerepel szerezhető szervezet szintje szolgálat színű t támogatói tárgy tárgyak többlet után vannak vásárolható vásárolt zsetonja által érnek érsz és óránként"
+    },
+    {
+      "id": "2.3",
+      "title": "Szankciók és ügyintézés",
+      "chapter": "2",
+      "version": "d3a723a5d755658b",
+      "terms": "a account admin adminjail adminra amelyhez az azonosító ban betartató börtön fa felhasználói felülete főadmin játékos játékosokat játékosra kapcsolódik kick kirúgás kiszabott kitiltás kötött lévő panasz panaszkönyv pk rangban sa segítő serial szabályokat szerver szerveren szerverről szuperadmin számítógéphez ucp vagy való webes által és"
+    },
+    {
+      "id": "3.1",
+      "title": "MG – MetaGaming",
+      "chapter": "3",
+      "version": "547ab4a31830825f",
+      "terms": "a amit feje felhasználása fölött ic információ karaktere kimondod látsz nevét ooc példa valakinek"
+    },
+    {
+      "id": "3.2",
+      "title": "DM – DeathMatch",
+      "chapter": "3",
+      "version": "edc6e449b149b8e0",
+      "terms": "a az beszól egy egyértelműen előzmény erre esel fegyverhasználatra fegyvert frakció félnek háttér igazoltatás illegális indok játékost kell kezdhet kommunikációval konfliktusokat kézzel lelőni lövöldözést megadást megadó megoldani megölöd mindkét neked neki nem nélkül nélküli ok példa rendőr rp rántasz sem sima tagja tartani te tilos tiszteletben vagy valaki vel és ölés"
+    },
+    {
+      "id": "3.3",
+      "title": "RK – RevengeKill",
+      "chapter": "3",
+      "version": "c10f7985a6091e73",
+      "terms": "a adott aki az azt ben bosszú bosszút egy elvitelére ez fel halál helyszínre hogy járműved keresheted korábbi lelőtt lezárulta lövöldözésben megölnek megölt megölöd múlva nak nap nem példa például rajta re rk rp sem számít szól te tilalom után utáni visszamehetsz visszamész állj és örökre újraéledés"
+    },
+    {
+      "id": "3.4",
+      "title": "PG – PowerGaming",
+      "chapter": "3",
+      "version": "59b55521bd5bd591",
+      "terms": "a adnia amit cselekvés célra egy elfutsz ellenállási ennek esélye fegyveres fegyvert fenyegetést figyelmen fog fognak frakció ha hagyni hősködés illegális ilyenkor kell kezdeni kívül körbevesz körbevették közelről közvetlen lövöldözést magát meg megfelelően megtenni menekülési mernél minősülhet mégis nek nem nincs olyan pg példa rendőr rendőrök reális rp rád rántani tagját tart te teljesen tilos több után vagy valóságban zned életveszélyben és üldözés"
+    },
+    {
+      "id": "3.5",
+      "title": "DB – DriveBy",
+      "chapter": "3",
+      "version": "18ef1cbd73457f50",
+      "terms": "a egy emberölés hogy járművel játékosra kocsival megöld példa ráállsz szándékosan"
+    },
+    {
+      "id": "3.6",
+      "title": "SK – SpawnKill",
+      "chapter": "3",
+      "version": "730f8569ab88bc05",
+      "terms": "3 4 a amíg az betöltés betöltése beáll cp egy egyből ennyi frissen idő interior jelenik játékos jében kell kijönni közbeni lefutott meg megjelent megölöd miatt mielőtt másodpercig nem onnan példa spawnolás te tud valaki volna védett és ölés"
+    },
+    {
+      "id": "3.7",
+      "title": "Force RP",
+      "chapter": "3",
+      "version": "930a30306c55cb37",
+      "terms": "/me a az det erőlteted erősen helyette hogy john játékosra le meghaljon megüti más olyan példa rp saját t vagy írod"
+    },
+    {
+      "id": "3.8",
+      "title": "NonRP",
+      "chapter": "3",
+      "version": "42f699e64a61142e",
+      "terms": "a amit automatikusan cselekvés főként hibák irreális járműhasználat kisebb közben közlekedés manőverek meg nagy nem nonrp nrk reális rp s sebességű szabályszegésnek szankcionálhatók számítanak szándékos szándékosan súlyosan tennél tilos ugratások vagy valóságban veszélyes vezetési véletlen és üldözés"
+    },
+    {
+      "id": "3.9",
+      "title": "Nem látható cselekvések",
+      "chapter": "3",
+      "version": "928e95176210532b",
+      "terms": "/me a ahhoz alá apró automatikus az beírod cselekvéseket dolgokat egy ellátsz elrejtesz előveszed ha kell le leírni látható lényegesebb megvizsgálsz mindennapi nem nevét nincs paranccsal példa például pénzt rendszerben rp ruhád stb sérültet telefonon telefont utalsz vagy valakinek valamit zni"
+    },
+    {
+      "id": "3.10",
+      "title": "Szereptévesztés",
+      "chapter": "3",
+      "version": "9f63dac05c5d3400",
+      "terms": "a amely cselekedet drogot karaktered minden nem olyan példa rendőrként személyiségét szerepét tükrözi vagy árulsz"
+    },
+    {
+      "id": "3.11",
+      "title": "Nyomós indok",
+      "chapter": "3",
+      "version": "e8e66260f73ad697",
+      "terms": "a ami apró az beszólás bárhol helyét indok indokkal is karambol lehet megállná más nem nyomós sérelem vagy valóságban ölni"
+    },
+    {
+      "id": "3.12",
+      "title": "Forgalmas hely és kieső helyek",
+      "chapter": "3",
+      "version": "4e6fd93fb21a1cca",
+      "terms": "a ahol ami autópálya az blippel elhagyatott forgalmas forgalmasak gyengébb hely helyek helyen helynek helyszínek is itt jelölt kieső környékük lövöldözni nem nyilvános nélkül ok publikus például rabolni sokan sziget számítanak tengerpart tilos térképen vagy valóságban vannak védelem és üres"
+    },
+    {
+      "id": "3.13",
+      "title": "RP szituáció",
+      "chapter": "3",
+      "version": "2522f59a0ba40eae",
+      "terms": "a addig aktív amelyben amíg az csak esemény helyzet idejére interakció játékossal közvetlen le minden más nem olyan például rablás rp szerepjáték szituáció tart zajlik zárul üldözés"
+    },
+    {
+      "id": "3.14",
+      "title": "Kilépés RP szituáció közben",
+      "chapter": "3",
+      "version": "6e64157e48ea97e1",
+      "terms": "20 addig akkor alól alóli ami az belül bármilyen csak fogva folytatódik ha hasonló kell ki kiléphetsz kilépni kilépsz kilépésnek kivárnod közben léphetsz maga nem oknál percen percet rp szankciót szituáció számít súlyos tilos után utána vagy valami von véget ért és üldözés"
+    },
+    {
+      "id": "3.15",
+      "title": "Visszatérés az RP szituációba",
+      "chapter": "3",
+      "version": "3d9dc59dd922e498",
+      "terms": "a adott animba az egyaránt ellátták ez ha illegális kerülsz legális meghalsz nem oldalra orvosi rp segítségre szabály szituációba szorultál sérülésedet térhetsz tűzharcban ugyanabba vagy vissza vonatkozik és"
+    },
+    {
+      "id": "3.16",
+      "title": "Menekülés és tűznyitás menekülés közben",
+      "chapter": "3",
+      "version": "4d5e5080bd42635d",
+      "terms": "a annak az büntethető civilre csak előli eset esetben ez forgalmi frakció ha hiánya illegális indok indokolatlanul indokolt intézkedés is jogosítvány jármű játékos közben közvetlenül lehet lett lövöldözés menekülni menekülés meneküléshez menekülő menekülőt mindenkire más nek nem nonrp nyitni nyomós nélküli például rendőr rendőri rendőrre szabály számít szükséges tagjaira tilos totálkáros tüzet vagy veszélyezteti vonatkozik városban és önmagában üldöző"
+    },
+    {
+      "id": "3.17",
+      "title": "Halál RP",
+      "chapter": "3",
+      "version": "da02e5b287668fed",
+      "terms": "a direkt jár magad megszegése megölni szabály szankcióval súlyos tilos"
+    },
+    {
+      "id": "3.18",
+      "title": "Prémium kártyák az RP-ben",
+      "chapter": "3",
+      "version": "746a8b43138236c9",
+      "terms": "a használata kártyák közben prémium rp szituáció tilos"
+    },
+    {
+      "id": "3.19",
+      "title": "Gyógyszerek az RP-ben",
+      "chapter": "3",
+      "version": "5188cdd746d1c965",
+      "terms": "gyógyszert gyógyító használni itemet közben lövöldözés más például rp szituáció tilos vagy verekedés vitamint üldözés"
+    },
+    {
+      "id": "3.20",
+      "title": "NPC-k bántása",
+      "chapter": "3",
+      "version": "c88767640575fc2c",
+      "terms": "a bankrablás bolt boltokban bármilyen helyeken kaszinóban ket kivétel lévő megtámadni más módon npc tilos vagy és ütni"
+    },
+    {
+      "id": "3.21",
+      "title": "Idő és /do",
+      "chapter": "3",
+      "version": "ecfa4caeba365855",
+      "terms": "/do a az eltelt ezért használata idő időt lehet nem szerveren telik tilos típusú valós x átugrani"
+    },
+    {
+      "id": "3.22",
+      "title": "Érzékeny RP",
+      "chapter": "3",
+      "version": "c2a679f37b901d44",
+      "terms": "1 2 a alapvetően az baráti beleegyezés beleegyezésével bántó csak egy egymás egymást egész elnézhető erőszakos ez fajulhat fakadó feszültségkeltésnek folyamatos folytatni fél gyalázásává gyalázó ha használni ic ilyen indoklással indokolatlanul indulatos ismételgetett járhat játékost karakterek keretek kivétel konfliktus kölcsönösen körülmények közben között lecigányoz lehet lényege megengedett mert más másik mértékben módon n nem nélkül odavetett ooc poénként például random rasszista rasszistán rp résztvevők sem semmilyen szabad szankció szavakat szexuális szituációból számít szándékkal származásának szót sért sértegetik sértés t tartós teljes tilos történik vagy valaki valódi veszekedés viccből vita vitában vállalják zaklatássá érte és"
+    },
+    {
+      "id": "3.23",
+      "title": "Sérülések",
+      "chapter": "3",
+      "version": "49492fde9198d0f2",
+      "terms": "a az azonnal cselekedned eljátszására ennek ezt ha harcolni kell lehetővé megfelelően nem nincs reálisan rp részletes szabály szituáció sérülés sérülések súlyos teljes teszi tilos tovább után viselkedned értékűen"
+    },
+    {
+      "id": "3.24",
+      "title": "Animban lévő játékos",
+      "chapter": "3",
+      "version": "45e7fc515316a645",
+      "terms": "a animba animban egy ha is játékos játékost került kirabolható kirabolni kivétel közös lévő lövöldözés miatt például rp szigeten tilos verekedés véletlenszerűen"
+    },
+    {
+      "id": "3.25",
+      "title": "IC és OOC keverése",
+      "chapter": "3",
+      "version": "ed4c86df1662a4d2",
+      "terms": "az esetén figyelmeztetés ic ismétlés jár keverése ooc szankció tilos érte és"
+    },
+    {
+      "id": "3.26",
+      "title": "Graffiti",
+      "chapter": "3",
+      "version": "7e2a9549dd07ee8d",
+      "terms": "16 22 3 8 a admin adminok az bandajelzésre bármely csoportot de discord egy elkövetőre elleni eltávolíthatja erőszakos felirat feliratot frakció fun fórumnév graffitit graffitivel graffitizéssel gyalázó gyűlöletkeltő hangulat használható hirdetése ic illetve illő intézmény jeleneteket jellegű játékos játékosok karakterhez kifejezéseket kiszólás kiírni készíteni lealacsonyító lejárató lásd megjeleníteni más mém nevét nélkül ooc például rajzot rasszista rendőrség szabályzatba szankció szavak szavakat személy szerinti szerver szexuális szándékkal sértegetése sértő tartalmat tartalmú területjelölésre tilos trágár trágárság vagy valós vonatkozik ábrázolható ábrázoló és ütköző üzenetekre"
+    },
+    {
+      "id": "3.27",
+      "title": "Fegyverviselés",
+      "chapter": "3",
+      "version": "fb257e477c29db8c",
+      "terms": "a assault az birtokában csak céljából el engedéllyel engedély ez fegyverek fegyvereket fegyvert fegyverviselésnek hasonló helyzetekbe helyzetekre hordani hátadon hétköznapi indokolatlan indokolatlanul intézkedés kiprovokálása kizárólag készültségi lel megfelelő mész nagykaliberű nagyobb nem nélkül ok például rablásokhoz rendőri rifle sem szabad szereltetni számít tervezett tilos vagy valók viselni viszel vásárolható és üldözés"
+    },
+    {
+      "id": "3.28",
+      "title": "Mentősök védelme",
+      "chapter": "3",
+      "version": "f6833a184c0b93fe",
+      "terms": "elrabolni indokkal kirabolni lehet lévő mentőst nyomós sem szolgálatban vagy"
+    },
+    {
+      "id": "4.1",
+      "title": "Egy játékos, egy account, egy karakter",
+      "chapter": "4",
+      "version": "ece215fb16bb5000",
+      "terms": "accountja egy embernek karaktere lehet maximum és"
+    },
+    {
+      "id": "4.2",
+      "title": "Account és karakter eladása, megosztása",
+      "chapter": "4",
+      "version": "41d23a0ecf3c25a8",
+      "terms": "a account bármi cseréje eladása hasonló jár karakter kitiltással megosztása megszegése szabály tilos vagy végleges átadása és"
+    },
+    {
+      "id": "4.3",
+      "title": "Büntetés megkerülése, multi account",
+      "chapter": "4",
+      "version": "db3234f8bf48ff1b",
+      "terms": "accountot accounttal alatt bármilyen büntetés csinálni játszani kitiltás multi más tilos vagy új"
+    },
+    {
+      "id": "4.4",
+      "title": "Új számítógép, hardvercsere",
+      "chapter": "4",
+      "version": "80ae9e3350c3be43",
+      "terms": "a accountodhoz az bármilyen csatolt előtt felcsatlakozás gép ha hardvercsere kell kérned megváltozik okból serial szerverre való váltást új"
+    },
+    {
+      "id": "4.5",
+      "title": "Karakternév",
+      "chapter": "4",
+      "version": "fa868238db72e63c",
+      "terms": "4 7 a angol csak de dr egy el eltérés előtt engedélyezett ennél esetekben esetén felel feri fogadható fun főként gusztáv ha hangzású hasonló használata használni hosszabb híresség ic indoklás is jár játék karakter karakternév karaktertörténet kell keresztnevet keresztnévből kitiltással kivételes kizárólag kérned külföldi lehet lásd magyar meg megfelelő megszegése más nem neve neved nevével név névelőtagok névvel névváltást például regisztrálni szabály szerveren tilos vagy van vezeték vezetéknévből végleges állhat és"
+    },
+    {
+      "id": "4.6",
+      "title": "Karakter kinézete",
+      "chapter": "4",
+      "version": "ecb1a05c9cd9dafa",
+      "terms": "a bugos direkt fun férfiként használni is karaktered kell kinézetét pink például realisztikusan reálisan ruhaboltban ruhákat stb szemöldök tilos vagy összeraknod összeállítani összeállítást"
+    },
+    {
+      "id": "4.7",
+      "title": "Névváltás",
+      "chapter": "4",
+      "version": "26c6f46610b45933",
+      "terms": "a az ha karaktereden karaktert kezdeni kihasználni körözés lehetőség marad megoldás n nem névváltás névváltásra rajtad szeretnél tilos ucp van új"
+    },
+    {
+      "id": "5.1",
+      "title": "OOC viselkedés",
+      "chapter": "5",
+      "version": "414109521f37f4c8",
+      "terms": "adminjail ban járhat ooc stílus szidás sértegetés tilos érte és"
+    },
+    {
+      "id": "5.2",
+      "title": "OOC hazugság",
+      "chapter": "5",
+      "version": "b01006e33db79c26",
+      "terms": "adminnak az dolgokra ha hatással hazudni ic is játékosnak lehet más ooc tilos"
+    },
+    {
+      "id": "5.3",
+      "title": "OOC kereskedelem",
+      "chapter": "5",
+      "version": "b1f0bf17030bd260",
+      "terms": "a accountot cc cserélni is itemet jár játékbeli kereskedni kezdeményezés kitiltással kérni megszegése már módon ooc pp pénzt pénzért szabály szabályszegés szankció szintén súlyos tilos vagy vagyont valódi vel végleges érte és"
+    },
+    {
+      "id": "5.4",
+      "title": "Más szerver hirdetése",
+      "chapter": "5",
+      "version": "cf6f59e0c1be5f3a",
+      "terms": "a hirdetése is más szerver szerveren tilos"
+    },
+    {
+      "id": "5.5",
+      "title": "Segédprogramok és csalás",
+      "chapter": "5",
+      "version": "59c6e97049abe6b6",
+      "terms": "a afk amely amik antiafk automata automatizáció az azokat beleértve biztosít bármilyen elkészítése előnyt emellett formában használata helyetted időzítők is jogosulatlan játékosokkal makró manipulálni mechanikus megakadályozni megtéveszteni mod más módokat módon működését olyan programok példa rendszerek segédprogram shader szemben szoftveres terjesztése tevékenységet tilos vagy végeznek és"
+    },
+    {
+      "id": "5.6",
+      "title": "Bug kihasználása",
+      "chapter": "5",
+      "version": "f387d037f23a658c",
+      "terms": "a adminoknak az bug bugot bármilyen collisionben discordján egy előnyödre fordítani fórumon ha helye helyzetet hibát ilyen jelenteni jelentés jármű járművön játékban játékost kell kihasználni kihasználása kihasználó lehet leponyvázott menni minden no privátban például saját szerver szigorúan tilos tárgyon vagy van vezetőségnek át és észlelt"
+    },
+    {
+      "id": "5.7",
+      "title": "Floodolás",
+      "chapter": "5",
+      "version": "4bc556bb65dd5472",
+      "terms": "a hívásokkal interakciókkal ismétlődő játékost más parancsokkal szervert terhelni tilos többi vagy zavarni üzenetekkel"
+    },
+    {
+      "id": "5.8",
+      "title": "Külső programok használata",
+      "chapter": "5",
+      "version": "b510c257fc0441d5",
+      "terms": "a alkalmazást az discord ez ezekből fel használható használni ic információ kommunikációra kívüli mg nem stb szerveren szerzett teamspeak tilos"
+    },
+    {
+      "id": "5.9",
+      "title": "Stream és videózás",
+      "chapter": "5",
+      "version": "f1d7209a4917cd9c",
+      "terms": "a akciók aktív annak az belső bizalmas büntetjük engedéllyel engedélyével ezeket felületeire ha használsz ic infót is játékból kameraképeire kitenni kivéve kizárólag képet készíthetsz leader lehet levideózni mdc megadott megegyezően megfelelően megfigyelési megjeleníteni mg mutatni más műveleti nek nyomozati re részeket streamben streamelhetsz streamjéből streamsniping szabadon szabályozással szerzett szoba számít t tek tilos ugyanez vagy vagyis valamint vezetői videót vonatkozik vonatkozó és"
+    },
+    {
+      "id": "5.10",
+      "title": "Panaszkönyv (PK) használata",
+      "chapter": "5",
+      "version": "4421b4f0326bfe0f",
+      "terms": "bármelyik előre ezt jelezni játékosra kell lehet nem panaszkönyvet írni"
+    },
+    {
+      "id": "5.11",
+      "title": "AFK",
+      "chapter": "5",
+      "version": "0c838dea42c34b66",
+      "terms": "30 a admin afk alatt az el ez ha idő igaz inkább is játszott kell kickelhet le lépj menned munkákra nem perc sok számolódik túl után"
+    },
+    {
+      "id": "5.12",
+      "title": "OOC információ az IC-ben",
+      "chapter": "5",
+      "version": "e478531afb9fab17",
+      "terms": "azzal hirdetés ic információt közölni ooc rádió telefon tilos vagy visszaélni"
+    },
+    {
+      "id": "5.13",
+      "title": "OOC bosszú",
+      "chapter": "5",
+      "version": "282657f4518d8b73",
+      "terms": "az azt bosszúból ha is követi mg nek okból ooc rabolsz szankció számít súlyos vagy valakit zaklatsz és üldözöl"
+    },
+    {
+      "id": "5.14",
+      "title": "Voice chat",
+      "chapter": "5",
+      "version": "76c3b50500d4b51d",
+      "terms": "/do /me a chaten chatet cselekvéseket durva extrém ezek fizikai hangeffektet hangjaként hangtorzítót használata használhatod használni hűen jelezni karaktered karakteredhez kell kizárólag kommunikálnod lejátszani megengedett megnyilvánulás nem parancsokkal szóban tilos történéseket vagy voice zenét és"
+    },
+    {
+      "id": "5.15",
+      "title": "Log hamisítás",
+      "chapter": "5",
+      "version": "96431309f5815969",
+      "terms": "a bizonyítékok bármilyen hamisítása jár kitiltás logok módon tilos való végleges érte"
+    },
+    {
+      "id": "6.1",
+      "title": "Szintek",
+      "chapter": "6",
+      "version": "de552d6878beeaf1",
+      "terms": "1 100 a afk alapján az bizonyos eltöltött elérése fixek idő játékban karaktered lvl meghatározott nem nincs nő percek rendszer szerint szintbüntetés szintek szintje szintvisszaállítás számolódik után vagy"
+    },
+    {
+      "id": "6.2",
+      "title": "Kezdő játékosok védelme",
+      "chapter": "6",
+      "version": "71c93d369a41f083",
+      "terms": "6 a alatti játékos játékost kezdő kirabolni kivéve nem rablásban részt szigeten szint tilos vehet"
+    },
+    {
+      "id": "6.3",
+      "title": "Szint kijátszása",
+      "chapter": "6",
+      "version": "d5825a5fa4c37ac1",
+      "terms": "a jár kijátszása kitiltással megszegése szabály szint tilos örök"
+    },
+    {
+      "id": "6.4",
+      "title": "Helyszínek",
+      "chapter": "6",
+      "version": "c9287580f7dc6301",
+      "terms": "a kezdők lásd mindenhol máshol nem sziget szigeten szint számít védelme érvényes"
+    },
+    {
+      "id": "7.1",
+      "title": "Halál következménye",
+      "chapter": "7",
+      "version": "f616a732486dc50b",
+      "terms": "a drogokat elveszíti esetén eventes ezek fegyvereket fegyverre figyelmeztetés halál használatával játékos kerül kártya lehetőség lévő lőszereket nála prémium respawn túlvilágon vagy van visszaszerzésére és"
+    },
+    {
+      "id": "7.2",
+      "title": "Várakozás és újraélés",
+      "chapter": "7",
+      "version": "6180e9ce2b286e69",
+      "terms": "10 a aki az egy egyik együtt elveszett ha játékban játékkal karaktereddel kell kórházba meghalsz megtalálni nyerned nélkül perced sajnos sikerül tárgyaid tárgyaiddal téged túlvilágon van veszítesz visszatérned visszatérsz vár ördögöt"
+    },
+    {
+      "id": "7.3",
+      "title": "Memória",
+      "chapter": "7",
+      "version": "0323257fc156713c",
+      "terms": "a ahhoz ami arra az azaz előtti emlékszel halál halálodat időszakra információkra nem okozta rövid tartozó és"
+    },
+    {
+      "id": "7.4",
+      "title": "Mentős felsegítés",
+      "chapter": "7",
+      "version": "069ab40ac1ab5ecd",
+      "terms": "a ad ahhoz amihez animba csak felsegíteni ha halál kerültél köteles mentős már nem rendszer rp t tud után írni"
+    },
+    {
+      "id": "7.5",
+      "title": "Elveszett itemek",
+      "chapter": "7",
+      "version": "1ae5f28a51c78347",
+      "terms": "a bug el fa/sa ha itemet miatt szabályszegés vagy veszítettél visszaadhatja"
+    },
+    {
+      "id": "7.6",
+      "title": "CK – Character Kill",
+      "chapter": "7",
+      "version": "7d88d85870aa2e91",
+      "terms": "4 7 a akinek akkor annak az bele belül ck csak de ebben egy egyezik előző emlékeit engedély engedélyével esetben fejbelövést folytatja frakcióból ha hosszabb ic illegális indokolt is ismereteit játszania játékos játékosnak karakter karakterként karakterre karakterrel karakterét kell keretein kidolgozott kirúgás kötelező lehetséges lezárása leütést lásd lövést megtarthatja megtörténik megölése mert miatt minősíteni nak nem nevéhez nevét nélkül névváltás névváltásba például ragaszkodik rp rövid sima szeretnék szituációt tilos tudása tudását története történetszál történhet után vagy való véget végleges zni átvinni ér és új"
+    },
+    {
+      "id": "8.1",
+      "title": "Mik a védett tárgyak?",
+      "chapter": "8",
+      "version": "094b0f56ce1c961e",
+      "terms": "a ablak arany az duty event fegyver fk információs iratok item itemeket jelzi kulcsok körvonaluk prémium skines telefon tárgy védett és"
+    },
+    {
+      "id": "8.2",
+      "title": "Mit jelent a védelem?",
+      "chapter": "8",
+      "version": "b0bc5187b40f23ad",
+      "terms": "3 a csak csomagtartó el elkapásnál elvenni fegyvert figyelmeztetés gazdaság itemet lehet lásd nem prémium rablásnál rendvédelmi skines tilos tárgyak tárgyakkal után vehetők védett átverni és"
+    },
+    {
+      "id": "9.1",
+      "title": "Átverés",
+      "chapter": "9",
+      "version": "4d6dca124a5334a4",
+      "terms": "000 500 e event felett ft ingatlannal itemmel jármű járművel játékost lehet mindig más nyereményjátékkal pp prémium s szintén tilos tuninggal vagy verni át átverni értékig"
+    },
+    {
+      "id": "9.2",
+      "title": "Fegyver állapota és figyelmeztetések",
+      "chapter": "9",
+      "version": "8f5b9cb532de5276",
+      "terms": "a adásvételénél amit az azaz azokkal azt ben előtt ez ezekkel fegyver győződj hogy ic is jelölésű kapod kell lehet meg megnéznie nem nincs normál pp prémium például róla s skines szeretnél százalék tilos továbbra tárgyakra tényleg utólag vagy verni vevőnek visszatérítés vonatkozik védett vétel állapotot át átverni"
+    },
+    {
+      "id": "9.3",
+      "title": "Rendszeres átverés és naivitás kihasználása",
+      "chapter": "9",
+      "version": "ff7073f2a99f59cc",
+      "terms": "000 500 a az engedélyezetté ezért ft jár játékosokat kihasználni kitiltás közösségrombolás limit naivitásukat nem os rendszeres rendszeresen teszi tilos végleges átverni átverést érte érvényes ügyletenként"
+    },
+    {
+      "id": "9.4",
+      "title": "Saját felelősségű ügyletek",
+      "chapter": "9",
+      "version": "5bc81b7c2fc9dbc0",
+      "terms": "000 500 a ajánlat az bankkártya befektetési ezek ezekre felel felelősségedre ft hozzáadása ic játékos kártyádhoz kötöd limit másik nem os pénzduplázás pénzforgatás részletfizetés saját szerver vagy veszteségért vonatkozik átadása ügyek őket"
+    },
+    {
+      "id": "9.5",
+      "title": "Üzletelés rögzítése",
+      "chapter": "9",
+      "version": "464b389cb3aaa907",
+      "terms": "/me 000 1 200 a ajánlatot az bizonyítékként elfogadja ez ezt ft ha használható helyetted is kulcsot kézbe kötelező meg megállapodás miközben nem os paranccsal példa pénzt rendszer rögzíteni teszi tárgyát veszi válasz átadja átnyújtja és üzletelésnél"
+    },
+    {
+      "id": "9.6",
+      "title": "Nem hivatalos megállapodások",
+      "chapter": "9",
+      "version": "a7ed8a54f992e609",
+      "terms": "a adásvételen ami esik felelőssége játékosok kívül minden rögzített saját"
+    },
+    {
+      "id": "9.7",
+      "title": "Pénzügyi szolgáltatások",
+      "chapter": "9",
+      "version": "c4cb07f0c0676dbd",
+      "terms": "a felelősségére használja ic játékosok mindenki pénzügyi saját szolgáltatás által ügy üzemeltetett"
+    },
+    {
+      "id": "9.8",
+      "title": "Banki kamat",
+      "chapter": "9",
+      "version": "97df46e7018b1bb1",
+      "terms": "1 100 a az banki egyenleged felett ft ig is jár kamat legfeljebb millió milliónál mint ugyanannyi"
+    },
+    {
+      "id": "9.9",
+      "title": "Vagyonátruházás",
+      "chapter": "9",
+      "version": "841f2c79abbe99ec",
+      "terms": "az egy ha játékost megszánsz neki nem segítesz tilos vagyont vagyonátruházás átruházni és"
+    },
+    {
+      "id": "9.10",
+      "title": "Pénzátadás",
+      "chapter": "9",
+      "version": "eee67ce5db851311",
+      "terms": "/pay 000 1 a egyszeri ft limitje parancs"
+    },
+    {
+      "id": "9.11",
+      "title": "Eladási tiltások",
+      "chapter": "9",
+      "version": "61940b66d0eb7de2",
+      "terms": "eladni frakció itemet tilos vagyont és"
+    },
+    {
+      "id": "9.12",
+      "title": "Jogtalan vagyon",
+      "chapter": "9",
+      "version": "9730ee050bec6ed4",
+      "terms": "a csalással ha hiba jelentened jogtalanul jutottál kell kerül legális miatt nem szerzett törlésre vagyon vagyonhoz valamilyen úton"
+    },
+    {
+      "id": "9.13",
+      "title": "Ellenőrzés",
+      "chapter": "9",
+      "version": "0211c90031799657",
+      "terms": "a ellenőrzése feladata gyanús vagyongyarapodás vezetőség"
+    },
+    {
+      "id": "9.14",
+      "title": "Hirdetések",
+      "chapter": "9",
+      "version": "35900bad3b93ea82",
+      "terms": "a amit csak drog elrabolni erre ezek fegyver használható hely hirdetni hirdetésben hirdetésből hirdetésére ide illegális illegálisnak is legális legálisan lehet lopott megfelelő megvásárolni minden nem pl rabolni receptek receptje sem sima szolgáltatást szolgáló számít tartoznak tervrajza tervrajzok tilos tárgyat vagy valakit valóságban áru és"
+    },
+    {
+      "id": "9.15",
+      "title": "Földre letett tárgyak",
+      "chapter": "9",
+      "version": "5938bfdf9426b323",
+      "terms": "24 a akarod amiről arra automatikusan autó az azért biztosan bárki bármilyen csak csomagtere eltűnik felelősséget felveheti felvette felvétele formában földet földre földön ha használni hibáinak hogy kihasználása le lejárt letett lévő nem okból olyan ott pótoljuk rendszer szabályszegés szerezhetők szerver széf tegyél tenni tudod tárgy tárgyad tárgyak tárgyat tárolására törlődnek törlődött történő utána vagy valaki vissza viszont vállal érdemes értékes és óra óránként"
+    },
+    {
+      "id": "10.1",
+      "title": "Munkák",
+      "chapter": "10",
+      "version": "0f95898ef8c6049e",
+      "terms": "alap citygo classtrans cég hajóról hobbik horgászat kamionos munkák mélyvízi parti pénztáros rákászat taxi vállalkozás árúszállítás újgombászat"
+    },
+    {
+      "id": "10.2",
+      "title": "Munkások védelme",
+      "chapter": "10",
+      "version": "c4c7a29ea4a4f5d2",
+      "terms": "a alap bármilyen céges ezt hátráltatni intézkedés játékost kihasználni kirabolni kivételt képez közben munka munkát módon rendőri tilos vagy védelmet végző zaklatni és"
+    },
+    {
+      "id": "10.3",
+      "title": "Munkajármű",
+      "chapter": "10",
+      "version": "8a490b4610188440",
+      "terms": "a benzinkút bolt célra ellopni használni közben megengedett megállás munka munkajárművet mértékben például rövid saját teljes tilos"
+    },
+    {
+      "id": "10.4",
+      "title": "Horgászat",
+      "chapter": "10",
+      "version": "41c4df270f8f15e6",
+      "terms": "a aktív az csak csomagtartójában de elvenni forgalmas ha halakat halakra helyen horgászat horgászatnak horgászt inventorydban járműved kifogott közben lehet nem rablás rabolni szabad szabályai tárolhatod vonatkoznak vége általános és"
+    },
+    {
+      "id": "10.5",
+      "title": "Kamionos cég",
+      "chapter": "10",
+      "version": "e92bd39ba4a3fc02",
+      "terms": "000 500 a alap alkalmazottak az bérével céges céget célú ft gazdasági használata ig járművek kihasználni kitiltást kívüli lehetséges maga megegyezik munka munkákéval munkán nem rablási rendszert saját szabad szabályok szerint tilos után vagy való vele visszaélni visszaélés von védelme átverés és"
+    },
+    {
+      "id": "10.6",
+      "title": "AFK munka közben",
+      "chapter": "10",
+      "version": "d5436e4da5c468b0",
+      "terms": "a adminok afk az kickelhetnek közbeni mint munka ra sok szabály ugyanaz után vonatkozik általános"
+    },
+    {
+      "id": "10.7",
+      "title": "CityGo (taxi)",
+      "chapter": "10",
+      "version": "ef7459c8fb5743c9",
+      "terms": "a adminjailt az elfutni elől esetben esetén figyelmeztetést fizetni fizetés fizetést ismétlés játékból kell ki kifizetted kijátszani kilépni kiszállni kitiltást lehet maga megkerülni megkerülése mielőtt minden nem taxist tilos után vagy vonhat útdíjat"
+    },
+    {
+      "id": "10.8",
+      "title": "Gombászat",
+      "chapter": "10",
+      "version": "4cf9bf127f8f7679",
+      "terms": "a annak elvenni gombászkosarat rablásnál tartalmát tilos és"
+    },
+    {
+      "id": "11.1",
+      "title": "Licitálás",
+      "chapter": "11",
+      "version": "5513f10fd7549252",
+      "terms": "belépődíj bárki korlát licitálhat nincs szint tagság és"
+    },
+    {
+      "id": "11.2",
+      "title": "Helyszín",
+      "chapter": "11",
+      "version": "f5bf530c4157bd0c",
+      "terms": "a forgalmas hely helyszíne licit lövöldözni rabolni tilos és"
+    },
+    {
+      "id": "11.3",
+      "title": "Megnyert raktár",
+      "chapter": "11",
+      "version": "846331aaa219b1b7",
+      "terms": "3 a jogot lehet licithez megnyert nem raktár raktárból raktárt szabályok szokásos származó tárgyakra törlődik után vagy való vonatkoznak átadni óra"
+    },
+    {
+      "id": "12.1",
+      "title": "Ingatlan bejelentése",
+      "chapter": "12",
+      "version": "6c6f7aa55bbb3bc5",
+      "terms": "1 2 a ad adott annak az azt be bejelenteni bejelentés egy egyszer elfogadja első esedékes esedékessé ez ezt februárban februártól garázs ha havonta helyet hogy hónap hónapjában igénylés igénylésével ingatlan ingatlanokat ingatlanra ingatlant is januárban jelented jelenteni jelentettél jár játékos jén kell kivétel kártérítés követő legalább lehet lévő megigényelhesse megtenni március más napján napjától nem nélkül példa pótlás szabály szabályt szerveren tehát törlésért törlődik vagy visszatérítés válik városházán végéig érvényes és összes újra"
+    },
+    {
+      "id": "12.2",
+      "title": "Bérelt interior",
+      "chapter": "12",
+      "version": "8574a5f7cd4f1276",
+      "terms": "48 a bérlés egy előtt hétre különben lejárat meghosszabbítani megszűnik szól tudod órával"
+    },
+    {
+      "id": "12.3",
+      "title": "Ingatlan adásvétel",
+      "chapter": "12",
+      "version": "12d8f50a791605e4",
+      "terms": "az csak egyben egymáshoz eladni garázs ház ingatlannal ingatlanokat interiorból komplexum lehet például tartozó tilos több vagy álló átverni és"
+    },
+    {
+      "id": "12.4",
+      "title": "Jármű adásvétel",
+      "chapter": "12",
+      "version": "83b99c712af9f4f7",
+      "terms": "adásvétel amiben az hivatalos járművel le megállapodtatok rp tilos van zve ár átverni és"
+    },
+    {
+      "id": "12.5",
+      "title": "Tesztvezetés",
+      "chapter": "12",
+      "version": "cd8191bd5343f6b4",
+      "terms": "közben rabolni tesztvezetés tilos"
+    },
+    {
+      "id": "12.6",
+      "title": "Egyedi rendszám",
+      "chapter": "12",
+      "version": "0e5fa234e37e602a",
+      "terms": "a ban bizonyos esetben esetekben figyelmeztetés fogalmakat fun jár jármű legtöbb politikai rendszám rendszámért szabálytalan sértő tartalmazó tilos trágár törlése vagy és"
+    },
+    {
+      "id": "12.7",
+      "title": "Csomagtartó",
+      "chapter": "12",
+      "version": "d8d1cef670c185f4",
+      "terms": "a csomagtartó elvehető kivéve rablás során tartalma tárgyakat védett"
+    },
+    {
+      "id": "12.8",
+      "title": "Járműlopás",
+      "chapter": "12",
+      "version": "a11dae4929ba8b21",
+      "terms": "10 3 a azokat beindított ellophatók ellopni ha ic indokkal járművek járművet kivételt képeznek lehet lehetőség lásd megköveteli menekülési mentő munkajárművek más nem nincs nyomós például rendőrségi szerelőjárművek szituáció és"
+    },
+    {
+      "id": "12.9",
+      "title": "Helikopter",
+      "chapter": "12",
+      "version": "497612198de4dc71",
+      "terms": "a alapból bárhol csak ez ha helikopterrel indokkal kell le lehet maga megköveteli mellé nem például realitásra szankciót szituáció szállni szállsz törekedni után von városháza úgy"
+    },
+    {
+      "id": "12.10",
+      "title": "Drogsátor elhelyezése",
+      "chapter": "12",
+      "version": "f5425cbc617b1e5c",
+      "terms": "a admin ajtót akadályozva az beszorítani bezárni bútorokat bútorokba drogsátrat egymásba elhelyezni elhelyezve eltorlaszolni ha helyre interiorban játékost kell kérésére közlekedési lépcsőt nem rakni reálisan szabad sátrakat sátrakkal sátrat tilos utat vagy van át átjárót és összevissza üres"
+    },
+    {
+      "id": "12.11",
+      "title": "Adásvétel",
+      "chapter": "12",
+      "version": "df79f626d3562bf6",
+      "terms": "a adásvétel alátámasztaniuk az bizonyíthatóan bizonyítékkal elírt esetén feleknek félreértés irányadó kell megbeszélt során vagy vita állításukat ár összeg"
+    },
+    {
+      "id": "13.1",
+      "title": "Frakciók típusai",
+      "chapter": "13",
+      "version": "f32581aab95d44d4",
+      "terms": "a bandák bármelyik fk hasonlók illegális játékosra kartellek legális maffiák mentős mint másik ns ra rendvédelem szabályok szerelő ugyanazok vonatkoznak és"
+    },
+    {
+      "id": "13.2",
+      "title": "Tagfelvétel",
+      "chapter": "13",
+      "version": "5c752a9e94c25abc",
+      "terms": "4 5 a adni akció alapon civilt egyetlen erejéig felvenni frakcióba fórumos illegális ismeretség jelentkezéssel karaktert magyar miatt nevű névszabályt ooc pont például rangot tagot tagságot tartalmazza tilos vagy árusítani"
+    },
+    {
+      "id": "13.3",
+      "title": "Frakció itemek, HQ, járművek",
+      "chapter": "13",
+      "version": "0c7d1fe0bb87f508",
+      "terms": "a adni bérbe eladni felírt frakció frakción frakcióra hq itemmel járművek kereskedni maga maradnak szankciót t tilos után vagy von és örökre"
+    },
+    {
+      "id": "13.4",
+      "title": "Frakció pénze",
+      "chapter": "13",
+      "version": "ae85f6b8fc77cf5b",
+      "terms": "a egy ezért frakció frakciószámlán frakciószámláról használni kaszinóra kell kis kiveszed közös lévő magáncélra példa pénz tilos vagyona"
+    },
+    {
+      "id": "13.5",
+      "title": "Jogosultságokkal való visszaélés",
+      "chapter": "13",
+      "version": "bb5c14b55c6ca222",
+      "terms": "a adott barátod előnyhöz ezzel frakció jogosultságokkal juttatsz juttatásért kedvéért példa rendszerekkel rendvédelmi tilos vagy valakit visszaélni visszaélsz által és"
+    },
+    {
+      "id": "13.6",
+      "title": "Frakcióvezető",
+      "chapter": "13",
+      "version": "752fb0aa24d790d6",
+      "terms": "a felel felelős frakció is működéséért szabályos szabályszegéséért tagjaiért vezető és"
+    },
+    {
+      "id": "13.7",
+      "title": "Szabályszegés a frakcióban",
+      "chapter": "13",
+      "version": "b84278e5a5a7d22e",
+      "terms": "2 a adhat csak deaktiválásra fa/sa figyelmeztetés figyelmeztetést frakció frakciónak kerül tag után vagy vezetőségi"
+    },
+    {
+      "id": "13.8",
+      "title": "Szerelők árai",
+      "chapter": "13",
+      "version": "8905b5cc7fe96eab",
+      "terms": "a adhatsz borravalót feltüntetett jogosult kérni nem szerelő szerelőnek többet árnál"
+    },
+    {
+      "id": "13.9",
+      "title": "Frakcióváltás",
+      "chapter": "13",
+      "version": "268c48cc0d0a6b66",
+      "terms": "1 150 30 a alól amennyiben belül csatlakozhatsz dönt eláll előzmény esetben ettől ezen felment fk frakció frakcióba frakcióból ha hogy hozzá hétig ic jail jailt jump jár kapsz kell ki ki/rúgnak kilépsz/kirúgnak kritérium kérnie leader leaderének letöltése lépsz lépéstől megvan mehetsz minden másik nap napon nem perc rád szabadon számított után úgy"
+    },
+    {
+      "id": "13.10",
+      "title": "Frakcióháború",
+      "chapter": "13",
+      "version": "e1d6ada53faebd2b",
+      "terms": "a alatt az bosszú bázisát csak egy egyetlen egyéni előbb eseményektől esetén fel fenyegetéssel folyamatos frakció frakcióháború frakcióháborút frakciók frakciós függ gyűjtésére háború háttérrel ic illegális indokkal indokolatlan indítható is jogosít jár kell kezdeni kisebb komoly konfliktus korábbi kreatív között lehet lehetséges lövöldözés megfelelő miatt más nem nézeteltérés próbálkozni pusztán raid re realitás rp szabályok szabályszegés szankció számít szórakozás sértés területét tilos támadni tárgyalással után vagy valós vel vita általános érvényesek és ölések összecsapásra ügy ürügy"
+    },
+    {
+      "id": "14.1",
+      "title": "Rendvédelmi szervek",
+      "chapter": "14",
+      "version": "abfc19de643cbf81",
+      "terms": "a rendvédelmi rendőrség szerv"
+    },
+    {
+      "id": "14.2",
+      "title": "Fegyverhasználat",
+      "chapter": "14",
+      "version": "6f196f11c1eb6fa4",
+      "terms": "3 a adni adott akkor amely amennyiben aranyrúd aránytalan az csak dönt egyéb egyértelmű elfogás elsődleges esetben esetén ezt fegyverek fegyveres fegyverhasználat fegyverhasználathoz fegyverhasználatra fegyverrel fel feladata felszólítás felszólítások felszólításokat felszólítást figyelmen gyalogos ha hagyása használni helyzet helyzetet illetve indokolatlan indokolt is jelent jelentenek jogosít jármű járműből kell kerekeire kezdeményezése kezdeményezésére kezelése kivéve kívül közvetlen közvetlenül legalább lehet lehetővé lejárt lelövésére lövésre lövöldözés lövöldözésre lőni megszerzett menekülő mint minősül más nek nem nonrp nyit nyithat nyitnak nyitni nyomkövető nélkül olyan például pénzköteg rablás rablásnál rendőr rendőrre rendőrség skinekről sofőr során szabályok személyre szervezet szolgálati szándékosan teremteni teszi tilos továbbra támad ténye típusáról történő tüzet tűzharc ugyanazok utasaira utasok után vagy vezet viszonozhatja vonatkoznak életveszélyt és önmagában ürügyként"
+    },
+    {
+      "id": "14.3",
+      "title": "Sokkoló",
+      "chapter": "14",
+      "version": "4e2b75ce4aea98ab",
+      "terms": "bárhol bármikor használható használni indokkal járműből sokkolót tilos és"
+    },
+    {
+      "id": "14.4",
+      "title": "Elkobzott tárgyak",
+      "chapter": "14",
+      "version": "7c9a4c365d5aa1f5",
+      "terms": "az dobni elkobzott elkobzást elsikkasztani kell kukába követően tilos tárgyakat"
+    },
+    {
+      "id": "14.5",
+      "title": "Rendőr illegális HQ-n",
+      "chapter": "14",
+      "version": "2379532a3380bb17",
+      "terms": "belépni csak cselekedni hq illegális indokkal lehet nyomós ott ra és"
+    },
+    {
+      "id": "14.6",
+      "title": "Rendőrhergelés",
+      "chapter": "14",
+      "version": "3ab282073430f213",
+      "terms": "csalni hergelni háttér ic illegális indok intézkedésre kényszeríteni lövöldözésbe nélkül provokációból pusztán rendőrt rp szükséges tevékenységhez tilos vagy valós zaklatni"
+    },
+    {
+      "id": "14.7",
+      "title": "Rendvédelmi tagok elrablása",
+      "chapter": "14",
+      "version": "4f46a79db3d1e7a6",
+      "terms": "10 15 5 a egy el elkaptak elkövetői esetén frakció frakciótagot fős ha illegális indok indokkal jelenléte kizárólag legalább lásd létszámmal lévő megfelelő nyomós például rabolhat rendőr rendőrt rendőrök szolgálatban számú túszcsere és"
+    },
+    {
+      "id": "14.8",
+      "title": "Szolgálati jármű",
+      "chapter": "14",
+      "version": "cb67a0351a796977",
+      "terms": "akcióhoz akciókban csak csatlakozni ellopni használni indokkal járművel járművet járőrözni lehet nyomós rendőri saját szabad szolgálatban szolgálati tilos vagy és"
+    },
+    {
+      "id": "14.9",
+      "title": "MDC",
+      "chapter": "14",
+      "version": "18e4830c50a3929b",
+      "terms": "a az egy ha ismerősödnek jogával jár kitiltás körözését leveszed mdc például tilos visszaélni érte örök"
+    },
+    {
+      "id": "14.10",
+      "title": "Forgalmi ellenőrzés",
+      "chapter": "14",
+      "version": "ab73aefbb09df045",
+      "terms": "a automatikusan büntet duplatrafi erre közelében közvetlen külön lámpán mérni nincs piros rendszer sebességet szabály tilos traffipax áthaladásért"
+    },
+    {
+      "id": "14.11",
+      "title": "Házkutatás",
+      "chapter": "14",
+      "version": "ac92af132a734088",
+      "terms": "a bele házkutatásnál járműveket kinyittathatja nem nézhet rendőr széfbe viszont átkutathatja és"
+    },
+    {
+      "id": "14.12",
+      "title": "Bírságok",
+      "chapter": "14",
+      "version": "953ef3e37ddbf735",
+      "terms": "a ban btk bírságot ki kizárólag meghatározott rendvédelem szabhat összegben"
+    },
+    {
+      "id": "14.13",
+      "title": "Túsztárgyaló",
+      "chapter": "14",
+      "version": "937bef80220fd927",
+      "terms": "a akkor az azonnal azonnali behatolásra előzetesen esetén fegyveres fegyvert ha jogosult kezdeményez kizárólag megsebesítése megszegi megállapodást megölése rendvédelem rendőrség/tek ránt támadható támadást tárgyalás tárgyalási túsztárgyaló vagy véget ér és"
+    },
+    {
+      "id": "14.14",
+      "title": "Csekk",
+      "chapter": "14",
+      "version": "bb2bc0f0895f73c8",
+      "terms": "a csekk elfutni elől kiállított mentős más szolgálat tilos vagy által"
+    },
+    {
+      "id": "14.15",
+      "title": "Skines és prémium itemek elvétele",
+      "chapter": "14",
+      "version": "f0d16900257a9c31",
+      "terms": "3 a csak elkapásnál elvenni figyelmeztetés itemeket lehet prémium rendvédelmi skines után és"
+    },
+    {
+      "id": "14.16",
+      "title": "Egyszemélyes rendőri intézkedések és tűzharcok",
+      "chapter": "14",
+      "version": "952a7d646709b850",
+      "terms": "a az egyedül ellen elsődleges erősítés esetén fegyveres ha hogy illegális ilyenkor indokolatlan jelentős kezdhet kérése közvetlen lévő lövöldözést megengedett megszegése minősülhet nek nem nonrp pg rendőr saját szabály szemben szándékosan tag tudja támadás több túlerővel tűzharcot vagy visszavonulás védelme áll élet életveszély és önvédelem"
+    },
+    {
+      "id": "14.17",
+      "title": "NNI – Intézkedési szabályzat",
+      "chapter": "14",
+      "version": "3319cf17d48d374a",
+      "terms": "a alapvetően az bankrablásnál be beavatkozás betartásával bevetési bolt bűncselekmények bűnözés csak de egység egyéb elleni elsődleges esetben fegyveres feladata fellépés főként ilyenkor indokolt is járőrszolgálatot ki kisebb koordináló lehetséges megjelenhet nem nni nyomozások nyomozó nyomozói rablásokhoz rendőri szabályok szerepet szerv szervezett súlyos tölt túszhelyzetnél vonul váltja általános és"
+    },
+    {
+      "id": "14.18",
+      "title": "Telefon lefoglalása",
+      "chapter": "14",
+      "version": "0c5fbeabea887210",
+      "terms": "3 a alatt annak céljából ez idő játékos lefoglalhatja legfeljebb napra nyomozás rendvédelem tartalmát telefonját átvizsgálhatja és"
+    },
+    {
+      "id": "15.1",
+      "title": "Rablás menete",
+      "chapter": "15",
+      "version": "dd7b8871ff416d14",
+      "terms": "a az előrp előtt felszólítani hogy kötelező közölni lett rablás rabolt személyt vele áldozata és"
+    },
+    {
+      "id": "15.2",
+      "title": "Rablás pénzlimit",
+      "chapter": "15",
+      "version": "b85aaaee8730928c",
+      "terms": "000 1 el ft legfeljebb rablás során vehető"
+    },
+    {
+      "id": "15.3",
+      "title": "Mit nem szabad elvenni",
+      "chapter": "15",
+      "version": "47ae7aaf66615fe4",
+      "terms": "duty el event fegyvert iratot itemet járművet kinyittatni kulcsot közben lehet nem prémium rablás rablásnál skines széfet telefont vagy vehetsz és"
+    },
+    {
+      "id": "15.4",
+      "title": "Rablás utáni szabályok",
+      "chapter": "15",
+      "version": "e16bd4454c531ea2",
+      "terms": "a animba aranyrúd buzdítani elszállítani embert helikopterbe helikopterrel kényszeríteni lőni megsebesíteni megütni pénzkazetta pénzköteg rablás szállni tilos után vagy zsákmánnyal zsákmányt ölni öngyilkosságra"
+    },
+    {
+      "id": "15.5",
+      "title": "Mikor tilos rabolni",
+      "chapter": "15",
+      "version": "6c0d2ef0b8e34deb",
+      "terms": "6 a alap alatti animba animban az beülni de forgalmas ha helyen hirdetésből is járműben járműből játékos játékost került kezdeményezni kezdeni kezdő kezdőt kirabolni kivétel közben közös lehetséges lásd lévő mellé miatt munkát másik rablást rabolható rabolni random rp szabályokat szerepjátékos sziget szigeten szint tesztvezetés tilos vagy valaki végző általános és ül"
+    },
+    {
+      "id": "15.6",
+      "title": "Boltrablás",
+      "chapter": "15",
+      "version": "7e46f5a460c2a217",
+      "terms": "2 az birtokában boltot civil előrp fővel is kötelező legalább lehet megfelelő rabolhat rabolni tudás"
+    },
+    {
+      "id": "15.7",
+      "title": "ATM rablás",
+      "chapter": "15",
+      "version": "0a1a3b6dc987697e",
+      "terms": "1 2 3 a amíg arrébb atm az csak engedi et feltörni fővel ha használni helikopterrel helikoptert helyszínen helyzet húzni irreálisan járműhöz kazettát kell keresztül kitépett kötött közben külső legalább legfeljebb lehet maga meghalsz megköveteli megszegése minősül nek nem nonrp rablás rabolni rp segítségre sokáig szabály szankciót szituáció szállítani tart tilos térhetsz utcával után vagy vihető vissza von vonszolni városon és össze újraéledés"
+    },
+    {
+      "id": "15.8",
+      "title": "Bankrablás",
+      "chapter": "15",
+      "version": "6726e8ce53700587",
+      "terms": "5 bankot fővel legalább lehet rabolni"
+    },
+    {
+      "id": "15.9",
+      "title": "ATM- és bankrablás résztvevői",
+      "chapter": "15",
+      "version": "7195967b0ad9fd9a",
+      "terms": "atm bankot civil csak et frakciók illegális nem rabolhatnak és"
+    },
+    {
+      "id": "15.10",
+      "title": "Túszejtés",
+      "chapter": "15",
+      "version": "b81883be5d24cf12",
+      "terms": "000 14 2 3 5 7 a akár alapú alatt amely automatikus az azonnal azért bank be behatolásra bekerítés ben betartja birtokló biztonságba biztosításból békés börtönből csak cél de egy egyértelmű ejthet elkerülje elkövetők elkövetőknél ellenkezőjére elrablására elsődleges előny előre engedheti erősítést erőviszonyokat esetén fegyveres fel fenyegetés fenyegetéseket figyelembe frakció frakciónak ft félnek fölényben függetlenül fővel ha hajthat helyezése hogy hátrányban hősködni ic illegális illetve ilyenkor indok indokkal indokolatlan intézkedések is jelenlététől jelentős jogosult jóval kap kapcsolatot kell kevesebben kezdenie kezdhetnek kikényszerítésére kiszabadítása kivégezni kivéve komolyan kreatív kulcsszemély kérhető kérniük kölcsönadni köteles követelés követeléseket követelést közben közvetlen közvetlenül külső legalább legfeljebb lehet lehetőség lépések lévő lövöldözés lövöldözést meg megbeszélt megengedett megengedettek megfelelő meghal megrendezett megsebesíti megszegése megállapodásokat megöli menekülni mert mesterlövész mindig mindkét minősülhet már másik mérniük nagyszabású nek nem nemzeti nonrp nyit nyomós nélkül oldal pg pl provokálni például pénzt rablás reagálnia rendvédelem rendvédelmi rendőr rendőri rendőrnek rendőrség rendőrök reális rohamozni rp részt saját szabály szabályai szabályszegés szankciót személy szerzésére szintén szolgálatban szándékosan tag tagját tagra taktikai tartani tartózkodnia tek teljesíthetetlen teljesíthető teljesíti tilos továbbra támadás támadást támaszt támasztaniuk tárgyalniuk tárgyalás tárgyalásra tárgyalást távozását törekedni történnie túsz túszejtés túszejtők túszejtőkkel túszejtőknek túszhelyzetben túszhelyzetnél túszhelyzetre túsznak túszt túsztárgyaló túszért tüzeléstől tüzet tűznyitás tűzszünetet után vagy valós van vannak vennie veszély veszélyezteti veszélyeztetését vevő visszakérhető viszont vonatkoznak váltságdíj váltságdíjat védelme véget végre végrehajtás által átadta átadása életszerű életének életét ér érvényesek és önvédelem összes úgy útzár üldözés őt"
+    },
+    {
+      "id": "15.11",
+      "title": "Campelés",
+      "chapter": "15",
+      "version": "69bfec60c1433bb6",
+      "terms": "a campelni helyeket leadó tilos"
+    },
+    {
+      "id": "15.12",
+      "title": "Sziget",
+      "chapter": "15",
+      "version": "ed902ced71d48053",
+      "terms": "a animban forgalmas hely is itt játékos kezdő kirabolható lévő nem sziget szigeten szint számít"
+    },
+    {
+      "id": "15.13",
+      "title": "Mesterlövészfegyverek",
+      "chapter": "15",
+      "version": "5f912f696b88d9e5",
+      "terms": "a az bandaháború bankrablásnál ben bármilyen csak egyéb figyelembe használata használni illegális indokolatlan jogosít kell lehet lövöldözés lövöldözésre mesterlövészfegyver mesterlövészfegyvert mindig más nem rablások raid rp szigorúan szituációt tevékenységnél tilos túszhelyzetben utcai venni és"
+    },
+    {
+      "id": "15.14",
+      "title": "Gránátok",
+      "chapter": "15",
+      "version": "a98b2b97862ed2b6",
+      "terms": "a admin ahol az ben csak dm dobni figyelembe funolásból gránát gránátot ha használata használható használni helyiségbe háttere háttérrel ic illegális indokolatlan indokolja indokolt is kell korlátozottan lehet maga megszegése minősülhet nek nonrp oldalnak olyan pg raid rendőrnek rp szabály szankciót szigorú szigorúan szituáció szituációban szórakozásból tartózkodnak területre tilos történő túszhelyzetben túszok után vagy van vennie von életét és"
+    },
+    {
+      "id": "16.1",
+      "title": "Adminoktól kérhető és nem kérhető",
+      "chapter": "16",
+      "version": "19bfeec623b532fb",
+      "terms": "a adminoktól bármilyen előnyt ic javítást keresztül kérhetsz kérni más rendszeren report segítséget tankolást tilos vagy újraélesztést"
+    },
+    {
+      "id": "16.2",
+      "title": "Admin tisztelete",
+      "chapter": "16",
+      "version": "06e6ba57f8408f30",
+      "terms": "admin jár kitiltás megtévesztése minősítése rágalmazása szidása tilos érte és örök"
+    },
+    {
+      "id": "16.3",
+      "title": "AdminJail",
+      "chapter": "16",
+      "version": "729721205ba933a0",
+      "terms": "a admin adminjailből aki az berakott bírálhatják csak döntését fa/sa felül illetve ki tagjai vehet vezetőség és"
+    },
+    {
+      "id": "16.4",
+      "title": "Panasz adminra",
+      "chapter": "16",
+      "version": "ed25baa2cc603812",
+      "terms": "48 a adminra belül bizonyítékkal elbírálása fórumon kezdetét megfelelő panasz panaszt veszi írhatsz órán"
+    },
+    {
+      "id": "16.5",
+      "title": "Panasz játékosra",
+      "chapter": "16",
+      "version": "8db129cf477317a4",
+      "terms": "48 a belül bizonyítékkal elbírálása fórumon játékosra kezdetét megfelelő panasz panaszt veszi írhatsz órán"
+    },
+    {
+      "id": "16.6",
+      "title": "Unban kérelem",
+      "chapter": "16",
+      "version": "1945ed256e94284f",
+      "terms": "a csak fórumon indokkal is kérni lehet más nevében unbant"
+    },
+    {
+      "id": "16.7",
+      "title": "PC check",
+      "chapter": "16",
+      "version": "9cb4a8400bf69c7c",
+      "terms": "a admin alapesetben ha hozzáférést ilyet jelezd kérhet kérnek mégis nem számítógépedhez vezetőségnek"
+    },
+    {
+      "id": "16.8",
+      "title": "Büntetések",
+      "chapter": "16",
+      "version": "cc08220daa2dd610",
+      "terms": "a admin adminjail az ban belátása büntetés büntetések döntenek esetén figyelmeztetés ideiglenes illetve indok indoka kick meghatározottan olvasható résznél szerint típusai vezetőség végleges által és"
+    },
+    {
+      "id": "16.9",
+      "title": "Automatikus végleges kitiltás",
+      "chapter": "16",
+      "version": "59cac6e1626a1a7a",
+      "terms": "a account adatainak admin bug csalás ddos eladása elleni feltörés fun félrevezetése hamisítás használata híresség jár járnak játékos karakter kereskedelem kiadásáért kihasználása kijátszása kitiltás kitiltással következők külső log mdc megosztása multi más mások naivitás nevű ooc rendszerekkel rendszeres segédprogram személyes szerver szidása szint szintén támadásért vagy való vel visszaélés végleges átverés és"
+    },
+    {
+      "id": "16.10",
+      "title": "Bizonyíték",
+      "chapter": "16",
+      "version": "ee4cec81e6b1e718",
+      "terms": "a bizonyos bizonyíték elég esetben esetekben is kép legtöbb szükséges videós"
+    },
+    {
+      "id": "17.1",
+      "title": "Játékot elősegítő alap parancsok",
+      "chapter": "17",
+      "version": "4d189b80378a5c8b",
+      "terms": "/b /cveh /do /fegyverszerkesztes /hud /hudedit /me /megprobal /megprobalja /names /oldcar /pay /placedo /radarscale /rendszamok /toghud /togmyname 0 2 30 5 a ajtóit amiben az azonosítóval b be belüli benne betűvel beállítása chat cselekvéseit elrejtése elrendezésének fegyverek feje fejük felület földre fölött ha hud jármű járművek játékosnak kapcsolása karaktered karaktereden kezelni ki kifejezni kikapcsolni képernyődön közeli látható látni minden modellnévvel más mások méretének mérők méteren nem neved nevének ooc parancs portré pénz radar rakható rendszámának rp saját szeretnéd szituációt színesítő sáv tudod tudsz történéseket utolsó vagy vele átadása és ülsz ültél"
+    }
+  ]
+}

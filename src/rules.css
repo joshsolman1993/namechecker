@@ -1,0 +1,261 @@
+.rules .rulebar,
+.rules .version,
+.rules .examples button,
+.rules .chapters button,
+.rules .choices button,
+.rules .related button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.rules .rulebar {
+  justify-content: space-between;
+  margin: 28px 0 16px;
+}
+.rules .rulebar:first-child {
+  margin: 0;
+}
+.rules .version {
+  font-size: 13px;
+  color: var(--dim);
+  margin: 7px 0 23px;
+  gap: 7px;
+}
+.rules .version svg {
+  width: 16px;
+}
+.rules .reference {
+  display: inline-flex;
+  color: var(--lime);
+  font-size: 13px;
+  gap: 4px;
+}
+.rules .notice {
+  font-size: 13px;
+  color: #edca85;
+}
+.rules .examples,
+.rules .chapters,
+.rules .guide {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.rules .examples {
+  margin-top: 32px;
+}
+.rules .examples h2 {
+  grid-column: 1/-1;
+  margin-bottom: 6px;
+}
+.rules .examples button,
+.rules .chapters button,
+.rules .choices button,
+.rules .related button {
+  padding: 16px 18px;
+  text-align: left;
+  background: var(--panel);
+  border-radius: 8px;
+  flex-wrap: nowrap;
+}
+.rules .examples button {
+  border: 1px solid #373e38;
+}
+.rules .examples button svg,
+.rules .chapters button svg,
+.rules .related button svg {
+  margin-left: auto;
+  width: 16px;
+  color: var(--dim);
+}
+.rules .chapters small,
+.rules .choices small {
+  color: var(--lime);
+  min-width: 32px;
+}
+.rules .guide {
+  grid-template-columns: 32% minmax(0, 1fr);
+  align-items: start;
+  gap: 18px;
+}
+.rules .choices {
+  max-height: 58vh;
+  overflow: auto;
+  display: grid;
+  gap: 4px;
+}
+.rules .choices .picked {
+  background: #263323;
+  box-shadow: inset 3px 0 var(--lime);
+}
+.rules .answer {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 24px;
+  scroll-margin: 10px;
+  overflow-wrap: anywhere;
+}
+.rules .answer h2 {
+  margin: 7px 0 16px;
+  font-size: 23px;
+}
+.rules .answer .lead {
+  font-size: 18px;
+  color: var(--text);
+  font-weight: 600;
+  line-height: 1.55;
+}
+.rules blockquote {
+  margin: 18px 0;
+  padding-left: 15px;
+  color: #bbc4bf;
+  border-left: 2px solid var(--lime);
+  line-height: 1.6;
+  font-size: 14px;
+}
+.rules details,
+.rules .related {
+  border-top: 1px solid var(--line);
+  margin-top: 20px;
+  padding-top: 16px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.rules summary {
+  cursor: pointer;
+  color: var(--lime);
+}
+.rules li {
+  margin-bottom: 10px;
+}
+.rules ul {
+  padding-left: 17px;
+}
+.rules .related h3 {
+  font-size: 15px;
+}
+.rules .related button {
+  width: 100%;
+  padding: 9px 0;
+  color: var(--dim);
+}
+.rules .related button:hover {
+  color: var(--lime);
+}
+@media (max-width: 760px) {
+  .rules .examples,
+  .rules .guide,
+  .rules .chapters {
+    grid-template-columns: 1fr;
+  }
+  .rules .answer {
+    grid-row: 1;
+    padding: 16px;
+  }
+  .rules .choices {
+    max-height: 42vh;
+  }
+  .rules .guide:has(.answer) .choices {
+    grid-row: 2;
+  }
+  .rules .search input {
+    font-size: 14px;
+  }
+  .rules .lead {
+    font-size: 16px;
+  }
+  .rules .rulebar {
+    gap: 6px;
+  }
+  .rules .reference {
+    font-size: 12px;
+  }
+}
+.rules .smartSearch textarea {
+  field-sizing: content;
+  min-height: 26px;
+  line-height: 1.55;
+  resize: vertical;
+  max-height: 210px;
+}
+.askButtons,
+.aiHead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.askButtons .fast {
+  padding: 10px;
+  color: #c5cfcd;
+}
+.askButtons .primary {
+  padding: 0 16px;
+  gap: 8px;
+}
+.askButtons .primary:disabled {
+  opacity: 0.55;
+}
+.aiHint,
+.rules .assist .aiHint {
+  font-size: 12px;
+  color: var(--dim);
+  margin: 10px 0 0;
+}
+.aiHint span {
+  margin-left: 10px;
+}
+.rules .assist {
+  background: #1b221c;
+  border: 1px solid #485d37;
+  padding: 16px 21px 20px;
+  margin-top: 18px;
+  border-radius: 12px;
+}
+.aiHead {
+  color: var(--lime);
+  font-weight: 750;
+}
+.aiHead .icon {
+  margin-left: auto;
+}
+.assist .lead {
+  font-size: 17px;
+  color: var(--text);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.assist p {
+  margin: 8px 0 14px;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.spinner {
+  animation: spin 1s linear infinite;
+}
+@media (max-width: 860px) {
+  .smartSearch {
+    flex-wrap: wrap;
+  }
+  .askButtons {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .rules .askButtons .primary {
+    width: auto;
+  }
+  .aiHint span {
+    display: block;
+    margin-left: 0;
+  }
+  .rules .smartSearch textarea {
+    font-size: 14px;
+  }
+  .rules .smartSearch kbd {
+    display: none;
+  }
+}
